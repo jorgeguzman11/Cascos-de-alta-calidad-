@@ -1,0 +1,33 @@
+{
+  "name": "yelmo",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "catalog:build": "node scripts/build-catalog.mjs",
+    "catalog:images": "node scripts/generate-images.mjs",
+    "catalog:extract": "node scripts/extract-pdf-images.mjs",
+    "catalog": "npm run catalog:build && npm run catalog:images"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.45.4",
+    "framer-motion": "^11.11.9",
+    "lenis": "^1.1.13",
+    "qrcode": "^1.5.4",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.3",
+    "autoprefixer": "^10.4.20",
+    "pdfjs-dist": "^4.7.76",
+    "playwright": "^1.62.0",
+    "postcss": "^8.4.47",
+    "sharp": "^0.33.5",
+    "tailwindcss": "^3.4.14",
+    "vite": "^5.4.10"
+  }
+}

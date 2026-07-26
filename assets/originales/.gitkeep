@@ -1,0 +1,2 @@
+Fotos reales de los cascos, nombradas por código (ej. HX25BN900.png).
+npm run catalog:images las prefiere por encima de las ilustraciones generadas.

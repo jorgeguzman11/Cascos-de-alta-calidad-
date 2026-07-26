@@ -1,0 +1,20 @@
+<!-- YELMO — versión para fondos oscuros (tinta-950 #0A0A0B) -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 100" width="560" height="100">
+  <title>YELMO</title>
+  <mask id="visor-osc">
+    <rect x="0" y="0" width="100" height="100" fill="#fff"/>
+    <path d="M 22 30 L 50 54 L 78 30 M 50 54 L 50 86" fill="none" stroke="#000"
+          stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+  </mask>
+  <path d="M 50 6 C 75 6 91 24 91 49 L 91 78 C 91 87 85 93 76 93 L 24 93
+           C 15 93 9 87 9 78 L 9 49 C 9 24 25 6 50 6 Z"
+        fill="#D6FF35" mask="url(#visor-osc)"/>
+  <g transform="translate(122 10)" fill="none" stroke="#F2EEE6" stroke-width="14"
+     stroke-linecap="square">
+    <path d="M 7 7 L 33 40 L 59 7 M 33 40 L 33 73"/>
+    <path d="M 91 7 L 91 73 M 91 7 L 140 7 M 91 40 L 129 40 M 91 73 L 140 73"/>
+    <path d="M 172 7 L 172 73 L 221 73"/>
+    <path d="M 253 73 L 253 7 L 279 44 L 305 7 L 305 73"/>
+    <ellipse cx="363" cy="40" rx="26" ry="33"/>
+  </g>
+</svg>

@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.env
+.env.local
+*.log
+
+# PDFs del proveedor y fotos extraídas: pesan y son material de terceros.
+assets/pdf/*
+!assets/pdf/.gitkeep
+assets/originales/*
+!assets/originales/.gitkeep
