@@ -1,0 +1,3222 @@
+{
+  "generado": "2026-07-26T18:02:57.606Z",
+  "markup": 1.35,
+  "productos": [
+    {
+      "id": "smk-gtj-rover-gtj-gl283",
+      "sku": "GTJ-GL283",
+      "nombre": "SMK GTJ ROVER · Glossy",
+      "marca": "SMK",
+      "familia": "GTJ ROVER",
+      "tipo": "Integral",
+      "especificaciones": {
+        "tipo": "Integral",
+        "certificacion": "ECE 22.06",
+        "linea": "GTJ",
+        "acabado": "Glossy",
+        "colores": [
+          "Glossy"
+        ],
+        "tallas": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "viseras_disponibles": [
+          "Clear",
+          "75% Tinted",
+          "Mirror",
+          "Blue Mirror",
+          "Light Blue Mirror",
+          "Gold Mirror",
+          "Rainbow"
+        ],
+        "material": null
+      },
+      "imagen": "/img/productos/smk-gtj-rover-gtj-gl283.webp",
+      "destacado": false,
+      "costo_base": 120,
+      "markup": 1.35,
+      "precio_usd": 162.99,
+      "margen_bruto": 42.99
+    },
+    {
+      "id": "smk-gtj-rover-gtj-gl615",
+      "sku": "GTJ-GL615",
+      "nombre": "SMK GTJ ROVER · Glossy",
+      "marca": "SMK",
+      "familia": "GTJ ROVER",
+      "tipo": "Integral",
+      "especificaciones": {
+        "tipo": "Integral",
+        "certificacion": "ECE 22.06",
+        "linea": "GTJ",
+        "acabado": "Glossy",
+        "colores": [
+          "Glossy"
+        ],
+        "tallas": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "viseras_disponibles": [
+          "Clear",
+          "75% Tinted",
+          "Mirror",
+          "Blue Mirror",
+          "Light Blue Mirror",
+          "Gold Mirror",
+          "Rainbow"
+        ],
+        "material": null
+      },
+      "imagen": "/img/productos/smk-gtj-rover-gtj-gl615.webp",
+      "destacado": false,
+      "costo_base": 120,
+      "markup": 1.35,
+      "precio_usd": 162.99,
+      "margen_bruto": 42.99
+    },
+    {
+      "id": "smk-gtj-rover-gtj-gl659",
+      "sku": "GTJ-GL659",
+      "nombre": "SMK GTJ ROVER · Glossy",
+      "marca": "SMK",
+      "familia": "GTJ ROVER",
+      "tipo": "Integral",
+      "especificaciones": {
+        "tipo": "Integral",
+        "certificacion": "ECE 22.06",
+        "linea": "GTJ",
+        "acabado": "Glossy",
+        "colores": [
+          "Glossy"
+        ],
+        "tallas": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "viseras_disponibles": [
+          "Clear",
+          "75% Tinted",
+          "Mirror",
+          "Blue Mirror",
+          "Light Blue Mirror",
+          "Gold Mirror",
+          "Rainbow"
+        ],
+        "material": null
+      },
+      "imagen": "/img/productos/smk-gtj-rover-gtj-gl659.webp",
+      "destacado": false,
+      "costo_base": 120,
+      "markup": 1.35,
+      "precio_usd": 162.99,
+      "margen_bruto": 42.99
+    },
+    {
+      "id": "smk-gtj-rover-gtj-gl662",
+      "sku": "GTJ-GL662",
+      "nombre": "SMK GTJ ROVER · Glossy",
+      "marca": "SMK",
+      "familia": "GTJ ROVER",
+      "tipo": "Integral",
+      "especificaciones": {
+        "tipo": "Integral",
+        "certificacion": "ECE 22.06",
+        "linea": "GTJ",
+        "acabado": "Glossy",
+        "colores": [
+          "Glossy"
+        ],
+        "tallas": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "viseras_disponibles": [
+          "Clear",
+          "75% Tinted",
+          "Mirror",
+          "Blue Mirror",
+          "Light Blue Mirror",
+          "Gold Mirror",
+          "Rainbow"
+        ],
+        "material": null
+      },
+      "imagen": "/img/productos/smk-gtj-rover-gtj-gl662.webp",
+      "destacado": false,
+      "costo_base": 120,
+      "markup": 1.35,
+      "precio_usd": 162.99,
+      "margen_bruto": 42.99
+    },
+    {
+      "id": "smk-gtj-rover-gtj-ma771",
+      "sku": "GTJ-MA771",
+      "nombre": "SMK GTJ ROVER · Matt",
+      "marca": "SMK",
+      "familia": "GTJ ROVER",
+      "tipo": "Integral",
+      "especificaciones": {
+        "tipo": "Integral",
+        "certificacion": "ECE 22.06",
+        "linea": "GTJ",
+        "acabado": "Matt",
+        "colores": [
+          "Matt"
+        ],
+        "tallas": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "viseras_disponibles": [
+          "Clear",
+          "75% Tinted",
+          "Mirror",
+          "Blue Mirror",
+          "Light Blue Mirror",
+          "Gold Mirror",
+          "Rainbow"
+        ],
+        "material": null
+      },
+      "imagen": "/img/productos/smk-gtj-rover-gtj-ma771.webp",
+      "destacado": false,
+      "costo_base": 120,
+      "markup": 1.35,
+      "precio_usd": 162.99,
+      "margen_bruto": 42.99
+    },
+    {
+      "id": "smk-gtj-rover-gtj-ma872",
+      "sku": "GTJ-MA872",
+      "nombre": "SMK GTJ ROVER · Matt",
+      "marca": "SMK",
+      "familia": "GTJ ROVER",
+      "tipo": "Integral",
+      "especificaciones": {
+        "tipo": "Integral",
+        "certificacion": "ECE 22.06",
+        "linea": "GTJ",
+        "acabado": "Matt",
+        "colores": [
+          "Matt"
+        ],
+        "tallas": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "viseras_disponibles": [
+          "Clear",
+          "75% Tinted",
+          "Mirror",
+          "Blue Mirror",
+          "Light Blue Mirror",
+          "Gold Mirror",
+          "Rainbow"
+        ],
+        "material": null
+      },
+      "imagen": "/img/productos/smk-gtj-rover-gtj-ma872.webp",
+      "destacado": false,
+      "costo_base": 120,
+      "markup": 1.35,
+      "precio_usd": 162.99,
+      "margen_bruto": 42.99
+    },
+    {
+      "id": "smk-gtj-rover-gtj-ma624",
+      "sku": "GTJ-MA624",
+      "nombre": "SMK GTJ ROVER · Matt",
+      "marca": "SMK",
+      "familia": "GTJ ROVER",
+      "tipo": "Integral",
+      "especificaciones": {
+        "tipo": "Integral",
+        "certificacion": "ECE 22.06",
+        "linea": "GTJ",
+        "acabado": "Matt",
+        "colores": [
+          "Matt"
+        ],
+        "tallas": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "viseras_disponibles": [
+          "Clear",
+          "75% Tinted",
+          "Mirror",
+          "Blue Mirror",
+          "Light Blue Mirror",
+          "Gold Mirror",
+          "Rainbow"
+        ],
+        "material": null
+      },
+      "imagen": "/img/productos/smk-gtj-rover-gtj-ma624.webp",
+      "destacado": false,
+      "costo_base": 120,
+      "markup": 1.35,
+      "precio_usd": 162.99,
+      "margen_bruto": 42.99
+    },
+    {
+      "id": "smk-gtj-escape-gtj-gl575",
+      "sku": "GTJ-GL575",
+      "nombre": "SMK GTJ ESCAPE · Glossy",
+      "marca": "SMK",
+      "familia": "GTJ ESCAPE",
+      "tipo": "Integral",
+      "especificaciones": {
+        "tipo": "Integral",
+        "certificacion": "ECE 22.06",
+        "linea": "GTJ",
+        "acabado": "Glossy",
+        "colores": [
+          "Glossy"
+        ],
+        "tallas": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "viseras_disponibles": [
+          "Clear",
+          "75% Tinted",
+          "Mirror",
+          "Blue Mirror",
+          "Light Blue Mirror",
+          "Gold Mirror",
+          "Rainbow"
+        ],
+        "material": null
+      },
+      "imagen": "/img/productos/smk-gtj-escape-gtj-gl575.webp",
+      "destacado": false,
+      "costo_base": 120,
+      "markup": 1.35,
+      "precio_usd": 162.99,
+      "margen_bruto": 42.99
+    },
+    {
+      "id": "smk-gtj-escape-gtj-gl236",
+      "sku": "GTJ-GL236",
+      "nombre": "SMK GTJ ESCAPE · Glossy",
+      "marca": "SMK",
+      "familia": "GTJ ESCAPE",
+      "tipo": "Integral",
+      "especificaciones": {
+        "tipo": "Integral",
+        "certificacion": "ECE 22.06",
+        "linea": "GTJ",
+        "acabado": "Glossy",
+        "colores": [
+          "Glossy"
+        ],
+        "tallas": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "viseras_disponibles": [
+          "Clear",
+          "75% Tinted",
+          "Mirror",
+          "Blue Mirror",
+          "Light Blue Mirror",
+          "Gold Mirror",
+          "Rainbow"
+        ],
+        "material": null
+      },
+      "imagen": "/img/productos/smk-gtj-escape-gtj-gl236.webp",
+      "destacado": false,
+      "costo_base": 120,
+      "markup": 1.35,
+      "precio_usd": 162.99,
+      "margen_bruto": 42.99
+    },
+    {
+      "id": "smk-gtj-tourer-gtj-gl614",
+      "sku": "GTJ-GL614",
+      "nombre": "SMK GTJ TOURER · Glossy",
+      "marca": "SMK",
+      "familia": "GTJ TOURER",
+      "tipo": "Integral",
+      "especificaciones": {
+        "tipo": "Integral",
+        "certificacion": "ECE 22.06",
+        "linea": "GTJ",
+        "acabado": "Glossy",
+        "colores": [
+          "Glossy"
+        ],
+        "tallas": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "viseras_disponibles": [
+          "Clear",
+          "75% Tinted",
+          "Mirror",
+          "Blue Mirror",
+          "Light Blue Mirror",
+          "Gold Mirror",
+          "Rainbow"
+        ],
+        "material": null
+      },
+      "imagen": "/img/productos/smk-gtj-tourer-gtj-gl614.webp",
+      "destacado": false,
+      "costo_base": 120,
+      "markup": 1.35,
+      "precio_usd": 162.99,
+      "margen_bruto": 42.99
+    },
+    {
+      "id": "smk-gtj-tourer-gtj-gl515",
+      "sku": "GTJ-GL515",
+      "nombre": "SMK GTJ TOURER · Glossy",
+      "marca": "SMK",
+      "familia": "GTJ TOURER",
+      "tipo": "Integral",
+      "especificaciones": {
+        "tipo": "Integral",
+        "certificacion": "ECE 22.06",
+        "linea": "GTJ",
+        "acabado": "Glossy",
+        "colores": [
+          "Glossy"
+        ],
+        "tallas": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "viseras_disponibles": [
+          "Clear",
+          "75% Tinted",
+          "Mirror",
+          "Blue Mirror",
+          "Light Blue Mirror",
+          "Gold Mirror",
+          "Rainbow"
+        ],
+        "material": null
+      },
+      "imagen": "/img/productos/smk-gtj-tourer-gtj-gl515.webp",
+      "destacado": false,
+      "costo_base": 120,
+      "markup": 1.35,
+      "precio_usd": 162.99,
+      "margen_bruto": 42.99
+    },
+    {
+      "id": "smk-gtj-tourer-gtj-gl363",
+      "sku": "GTJ-GL363",
+      "nombre": "SMK GTJ TOURER · Glossy",
+      "marca": "SMK",
+      "familia": "GTJ TOURER",
+      "tipo": "Integral",
+      "especificaciones": {
+        "tipo": "Integral",
+        "certificacion": "ECE 22.06",
+        "linea": "GTJ",
+        "acabado": "Glossy",
+        "colores": [
+          "Glossy"
+        ],
+        "tallas": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "viseras_disponibles": [
+          "Clear",
+          "75% Tinted",
+          "Mirror",
+          "Blue Mirror",
+          "Light Blue Mirror",
+          "Gold Mirror",
+          "Rainbow"
+        ],
+        "material": null
+      },
+      "imagen": "/img/productos/smk-gtj-tourer-gtj-gl363.webp",
+      "destacado": false,
+      "costo_base": 120,
+      "markup": 1.35,
+      "precio_usd": 162.99,
+      "margen_bruto": 42.99
+    },
+    {
+      "id": "smk-gtj-tourer-gtj-ma545",
+      "sku": "GTJ-MA545",
+      "nombre": "SMK GTJ TOURER · Matt",
+      "marca": "SMK",
+      "familia": "GTJ TOURER",
+      "tipo": "Integral",
+      "especificaciones": {
+        "tipo": "Integral",
+        "certificacion": "ECE 22.06",
+        "linea": "GTJ",
+        "acabado": "Matt",
+        "colores": [
+          "Matt"
+        ],
+        "tallas": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "viseras_disponibles": [
+          "Clear",
+          "75% Tinted",
+          "Mirror",
+          "Blue Mirror",
+          "Light Blue Mirror",
+          "Gold Mirror",
+          "Rainbow"
+        ],
+        "material": null
+      },
+      "imagen": "/img/productos/smk-gtj-tourer-gtj-ma545.webp",
+      "destacado": false,
+      "costo_base": 120,
+      "markup": 1.35,
+      "precio_usd": 162.99,
+      "margen_bruto": 42.99
+    },
+    {
+      "id": "smk-gtj-libero-gtj-gl157",
+      "sku": "GTJ-GL157",
+      "nombre": "SMK GTJ LIBERO · Glossy",
+      "marca": "SMK",
+      "familia": "GTJ LIBERO",
+      "tipo": "Integral",
+      "especificaciones": {
+        "tipo": "Integral",
+        "certificacion": "ECE 22.06",
+        "linea": "GTJ",
+        "acabado": "Glossy",
+        "colores": [
+          "Glossy"
+        ],
+        "tallas": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "viseras_disponibles": [
+          "Clear",
+          "75% Tinted",
+          "Mirror",
+          "Blue Mirror",
+          "Light Blue Mirror",
+          "Gold Mirror",
+          "Rainbow"
+        ],
+        "material": null
+      },
+      "imagen": "/img/productos/smk-gtj-libero-gtj-gl157.webp",
+      "destacado": false,
+      "costo_base": 120,
+      "markup": 1.35,
+      "precio_usd": 162.99,
+      "margen_bruto": 42.99
+    },
+    {
+      "id": "smk-gtj-solid-gtj-gl100",
+      "sku": "GTJ-GL100",
+      "nombre": "SMK GTJ SOLID · Glossy",
+      "marca": "SMK",
+      "familia": "GTJ SOLID",
+      "tipo": "Integral",
+      "especificaciones": {
+        "tipo": "Integral",
+        "certificacion": "ECE 22.06",
+        "linea": "GTJ",
+        "acabado": "Glossy",
+        "colores": [
+          "Glossy"
+        ],
+        "tallas": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "viseras_disponibles": [
+          "Clear",
+          "75% Tinted",
+          "Mirror",
+          "Blue Mirror",
+          "Light Blue Mirror",
+          "Gold Mirror",
+          "Rainbow"
+        ],
+        "material": null
+      },
+      "imagen": "/img/productos/smk-gtj-solid-gtj-gl100.webp",
+      "destacado": false,
+      "costo_base": 110,
+      "markup": 1.35,
+      "precio_usd": 149.99,
+      "margen_bruto": 39.99
+    },
+    {
+      "id": "smk-gtj-solid-gtj-gl200",
+      "sku": "GTJ-GL200",
+      "nombre": "SMK GTJ SOLID · Glossy",
+      "marca": "SMK",
+      "familia": "GTJ SOLID",
+      "tipo": "Integral",
+      "especificaciones": {
+        "tipo": "Integral",
+        "certificacion": "ECE 22.06",
+        "linea": "GTJ",
+        "acabado": "Glossy",
+        "colores": [
+          "Glossy"
+        ],
+        "tallas": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "viseras_disponibles": [
+          "Clear",
+          "75% Tinted",
+          "Mirror",
+          "Blue Mirror",
+          "Light Blue Mirror",
+          "Gold Mirror",
+          "Rainbow"
+        ],
+        "material": null
+      },
+      "imagen": "/img/productos/smk-gtj-solid-gtj-gl200.webp",
+      "destacado": false,
+      "costo_base": 110,
+      "markup": 1.35,
+      "precio_usd": 149.99,
+      "margen_bruto": 39.99
+    },
+    {
+      "id": "smk-gtj-solid-gtj-ma200",
+      "sku": "GTJ-MA200",
+      "nombre": "SMK GTJ SOLID · Matt",
+      "marca": "SMK",
+      "familia": "GTJ SOLID",
+      "tipo": "Integral",
+      "especificaciones": {
+        "tipo": "Integral",
+        "certificacion": "ECE 22.06",
+        "linea": "GTJ",
+        "acabado": "Matt",
+        "colores": [
+          "Matt"
+        ],
+        "tallas": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "viseras_disponibles": [
+          "Clear",
+          "75% Tinted",
+          "Mirror",
+          "Blue Mirror",
+          "Light Blue Mirror",
+          "Gold Mirror",
+          "Rainbow"
+        ],
+        "material": null
+      },
+      "imagen": "/img/productos/smk-gtj-solid-gtj-ma200.webp",
+      "destacado": false,
+      "costo_base": 110,
+      "markup": 1.35,
+      "precio_usd": 149.99,
+      "margen_bruto": 39.99
+    },
+    {
+      "id": "smk-gtj-solid-gtj-ma300",
+      "sku": "GTJ-MA300",
+      "nombre": "SMK GTJ SOLID · Matt",
+      "marca": "SMK",
+      "familia": "GTJ SOLID",
+      "tipo": "Integral",
+      "especificaciones": {
+        "tipo": "Integral",
+        "certificacion": "ECE 22.06",
+        "linea": "GTJ",
+        "acabado": "Matt",
+        "colores": [
+          "Matt"
+        ],
+        "tallas": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "viseras_disponibles": [
+          "Clear",
+          "75% Tinted",
+          "Mirror",
+          "Blue Mirror",
+          "Light Blue Mirror",
+          "Gold Mirror",
+          "Rainbow"
+        ],
+        "material": null
+      },
+      "imagen": "/img/productos/smk-gtj-solid-gtj-ma300.webp",
+      "destacado": false,
+      "costo_base": 110,
+      "markup": 1.35,
+      "precio_usd": 149.99,
+      "margen_bruto": 39.99
+    },
+    {
+      "id": "smk-gtj-solid-gtj-ma500",
+      "sku": "GTJ-MA500",
+      "nombre": "SMK GTJ SOLID · Matt",
+      "marca": "SMK",
+      "familia": "GTJ SOLID",
+      "tipo": "Integral",
+      "especificaciones": {
+        "tipo": "Integral",
+        "certificacion": "ECE 22.06",
+        "linea": "GTJ",
+        "acabado": "Matt",
+        "colores": [
+          "Matt"
+        ],
+        "tallas": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "viseras_disponibles": [
+          "Clear",
+          "75% Tinted",
+          "Mirror",
+          "Blue Mirror",
+          "Light Blue Mirror",
+          "Gold Mirror",
+          "Rainbow"
+        ],
+        "material": null
+      },
+      "imagen": "/img/productos/smk-gtj-solid-gtj-ma500.webp",
+      "destacado": false,
+      "costo_base": 110,
+      "markup": 1.35,
+      "precio_usd": 149.99,
+      "margen_bruto": 39.99
+    },
+    {
+      "id": "smk-gullwin-venture-gl238",
+      "sku": "GL238",
+      "nombre": "SMK GULLWIN VENTURE · Glossy",
+      "marca": "SMK",
+      "familia": "GULLWIN VENTURE",
+      "tipo": "Modular",
+      "especificaciones": {
+        "tipo": "Modular",
+        "certificacion": "ECE 22.06",
+        "linea": "GULLWIN",
+        "acabado": "Glossy",
+        "colores": [
+          "Glossy"
+        ],
+        "tallas": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "viseras_disponibles": [
+          "Clear",
+          "Tinted",
+          "Mirror"
+        ],
+        "material": null
+      },
+      "imagen": "/img/productos/smk-gullwin-venture-gl238.webp",
+      "destacado": false,
+      "costo_base": 170,
+      "markup": 1.35,
+      "precio_usd": 230.99,
+      "margen_bruto": 60.99
+    },
+    {
+      "id": "smk-gullwin-venture-gl254",
+      "sku": "GL254",
+      "nombre": "SMK GULLWIN VENTURE · Glossy",
+      "marca": "SMK",
+      "familia": "GULLWIN VENTURE",
+      "tipo": "Modular",
+      "especificaciones": {
+        "tipo": "Modular",
+        "certificacion": "ECE 22.06",
+        "linea": "GULLWIN",
+        "acabado": "Glossy",
+        "colores": [
+          "Glossy"
+        ],
+        "tallas": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "viseras_disponibles": [
+          "Clear",
+          "Tinted",
+          "Mirror"
+        ],
+        "material": null
+      },
+      "imagen": "/img/productos/smk-gullwin-venture-gl254.webp",
+      "destacado": false,
+      "costo_base": 170,
+      "markup": 1.35,
+      "precio_usd": 230.99,
+      "margen_bruto": 60.99
+    },
+    {
+      "id": "smk-gullwin-venture-gl213",
+      "sku": "GL213",
+      "nombre": "SMK GULLWIN VENTURE · Glossy",
+      "marca": "SMK",
+      "familia": "GULLWIN VENTURE",
+      "tipo": "Modular",
+      "especificaciones": {
+        "tipo": "Modular",
+        "certificacion": "ECE 22.06",
+        "linea": "GULLWIN",
+        "acabado": "Glossy",
+        "colores": [
+          "Glossy"
+        ],
+        "tallas": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "viseras_disponibles": [
+          "Clear",
+          "Tinted",
+          "Mirror"
+        ],
+        "material": null
+      },
+      "imagen": "/img/productos/smk-gullwin-venture-gl213.webp",
+      "destacado": false,
+      "costo_base": 170,
+      "markup": 1.35,
+      "precio_usd": 230.99,
+      "margen_bruto": 60.99
+    },
+    {
+      "id": "smk-gullwin-venture-ma263",
+      "sku": "MA263",
+      "nombre": "SMK GULLWIN VENTURE · Matt",
+      "marca": "SMK",
+      "familia": "GULLWIN VENTURE",
+      "tipo": "Modular",
+      "especificaciones": {
+        "tipo": "Modular",
+        "certificacion": "ECE 22.06",
+        "linea": "GULLWIN",
+        "acabado": "Matt",
+        "colores": [
+          "Matt"
+        ],
+        "tallas": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "viseras_disponibles": [
+          "Clear",
+          "Tinted",
+          "Mirror"
+        ],
+        "material": null
+      },
+      "imagen": "/img/productos/smk-gullwin-venture-ma263.webp",
+      "destacado": false,
+      "costo_base": 170,
+      "markup": 1.35,
+      "precio_usd": 230.99,
+      "margen_bruto": 60.99
+    },
+    {
+      "id": "smk-gullwin-venture-ma264",
+      "sku": "MA264",
+      "nombre": "SMK GULLWIN VENTURE · Matt",
+      "marca": "SMK",
+      "familia": "GULLWIN VENTURE",
+      "tipo": "Modular",
+      "especificaciones": {
+        "tipo": "Modular",
+        "certificacion": "ECE 22.06",
+        "linea": "GULLWIN",
+        "acabado": "Matt",
+        "colores": [
+          "Matt"
+        ],
+        "tallas": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "viseras_disponibles": [
+          "Clear",
+          "Tinted",
+          "Mirror"
+        ],
+        "material": null
+      },
+      "imagen": "/img/productos/smk-gullwin-venture-ma264.webp",
+      "destacado": false,
+      "costo_base": 170,
+      "markup": 1.35,
+      "precio_usd": 230.99,
+      "margen_bruto": 60.99
+    },
+    {
+      "id": "smk-gullwin-charger-gl219",
+      "sku": "GL219",
+      "nombre": "SMK GULLWIN CHARGER · Glossy",
+      "marca": "SMK",
+      "familia": "GULLWIN CHARGER",
+      "tipo": "Modular",
+      "especificaciones": {
+        "tipo": "Modular",
+        "certificacion": "ECE 22.06",
+        "linea": "GULLWIN",
+        "acabado": "Glossy",
+        "colores": [
+          "Glossy"
+        ],
+        "tallas": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "viseras_disponibles": [
+          "Clear",
+          "Tinted",
+          "Mirror"
+        ],
+        "material": null
+      },
+      "imagen": "/img/productos/smk-gullwin-charger-gl219.webp",
+      "destacado": false,
+      "costo_base": 170,
+      "markup": 1.35,
+      "precio_usd": 230.99,
+      "margen_bruto": 60.99
+    },
+    {
+      "id": "smk-gullwin-charger-gl263",
+      "sku": "GL263",
+      "nombre": "SMK GULLWIN CHARGER · Glossy",
+      "marca": "SMK",
+      "familia": "GULLWIN CHARGER",
+      "tipo": "Modular",
+      "especificaciones": {
+        "tipo": "Modular",
+        "certificacion": "ECE 22.06",
+        "linea": "GULLWIN",
+        "acabado": "Glossy",
+        "colores": [
+          "Glossy"
+        ],
+        "tallas": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "viseras_disponibles": [
+          "Clear",
+          "Tinted",
+          "Mirror"
+        ],
+        "material": null
+      },
+      "imagen": "/img/productos/smk-gullwin-charger-gl263.webp",
+      "destacado": false,
+      "costo_base": 170,
+      "markup": 1.35,
+      "precio_usd": 230.99,
+      "margen_bruto": 60.99
+    },
+    {
+      "id": "smk-gullwin-charger-ma253",
+      "sku": "MA253",
+      "nombre": "SMK GULLWIN CHARGER · Matt",
+      "marca": "SMK",
+      "familia": "GULLWIN CHARGER",
+      "tipo": "Modular",
+      "especificaciones": {
+        "tipo": "Modular",
+        "certificacion": "ECE 22.06",
+        "linea": "GULLWIN",
+        "acabado": "Matt",
+        "colores": [
+          "Matt"
+        ],
+        "tallas": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "viseras_disponibles": [
+          "Clear",
+          "Tinted",
+          "Mirror"
+        ],
+        "material": null
+      },
+      "imagen": "/img/productos/smk-gullwin-charger-ma253.webp",
+      "destacado": false,
+      "costo_base": 170,
+      "markup": 1.35,
+      "precio_usd": 230.99,
+      "margen_bruto": 60.99
+    },
+    {
+      "id": "smk-gullwin-charger-ma254",
+      "sku": "MA254",
+      "nombre": "SMK GULLWIN CHARGER · Matt",
+      "marca": "SMK",
+      "familia": "GULLWIN CHARGER",
+      "tipo": "Modular",
+      "especificaciones": {
+        "tipo": "Modular",
+        "certificacion": "ECE 22.06",
+        "linea": "GULLWIN",
+        "acabado": "Matt",
+        "colores": [
+          "Matt"
+        ],
+        "tallas": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "viseras_disponibles": [
+          "Clear",
+          "Tinted",
+          "Mirror"
+        ],
+        "material": null
+      },
+      "imagen": "/img/productos/smk-gullwin-charger-ma254.webp",
+      "destacado": false,
+      "costo_base": 170,
+      "markup": 1.35,
+      "precio_usd": 230.99,
+      "margen_bruto": 60.99
+    },
+    {
+      "id": "smk-gullwin-charger-ma257",
+      "sku": "MA257",
+      "nombre": "SMK GULLWIN CHARGER · Matt",
+      "marca": "SMK",
+      "familia": "GULLWIN CHARGER",
+      "tipo": "Modular",
+      "especificaciones": {
+        "tipo": "Modular",
+        "certificacion": "ECE 22.06",
+        "linea": "GULLWIN",
+        "acabado": "Matt",
+        "colores": [
+          "Matt"
+        ],
+        "tallas": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "viseras_disponibles": [
+          "Clear",
+          "Tinted",
+          "Mirror"
+        ],
+        "material": null
+      },
+      "imagen": "/img/productos/smk-gullwin-charger-ma257.webp",
+      "destacado": false,
+      "costo_base": 170,
+      "markup": 1.35,
+      "precio_usd": 230.99,
+      "margen_bruto": 60.99
+    },
+    {
+      "id": "smk-gullwin-kresto-gl169",
+      "sku": "GL169",
+      "nombre": "SMK GULLWIN KRESTO · Glossy",
+      "marca": "SMK",
+      "familia": "GULLWIN KRESTO",
+      "tipo": "Modular",
+      "especificaciones": {
+        "tipo": "Modular",
+        "certificacion": "ECE 22.06",
+        "linea": "GULLWIN",
+        "acabado": "Glossy",
+        "colores": [
+          "Glossy"
+        ],
+        "tallas": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "viseras_disponibles": [
+          "Clear",
+          "Tinted",
+          "Mirror"
+        ],
+        "material": null
+      },
+      "imagen": "/img/productos/smk-gullwin-kresto-gl169.webp",
+      "destacado": false,
+      "costo_base": 170,
+      "markup": 1.35,
+      "precio_usd": 230.99,
+      "margen_bruto": 60.99
+    },
+    {
+      "id": "smk-gullwin-solid-gl100",
+      "sku": "GL100",
+      "nombre": "SMK GULLWIN SOLID · Glossy",
+      "marca": "SMK",
+      "familia": "GULLWIN SOLID",
+      "tipo": "Modular",
+      "especificaciones": {
+        "tipo": "Modular",
+        "certificacion": "ECE 22.06",
+        "linea": "GULLWIN",
+        "acabado": "Glossy",
+        "colores": [
+          "Glossy"
+        ],
+        "tallas": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "viseras_disponibles": [
+          "Clear",
+          "Tinted",
+          "Mirror"
+        ],
+        "material": null
+      },
+      "imagen": "/img/productos/smk-gullwin-solid-gl100.webp",
+      "destacado": false,
+      "costo_base": 170,
+      "markup": 1.35,
+      "precio_usd": 230.99,
+      "margen_bruto": 60.99
+    },
+    {
+      "id": "smk-gullwin-solid-gl200",
+      "sku": "GL200",
+      "nombre": "SMK GULLWIN SOLID · Glossy",
+      "marca": "SMK",
+      "familia": "GULLWIN SOLID",
+      "tipo": "Modular",
+      "especificaciones": {
+        "tipo": "Modular",
+        "certificacion": "ECE 22.06",
+        "linea": "GULLWIN",
+        "acabado": "Glossy",
+        "colores": [
+          "Glossy"
+        ],
+        "tallas": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "viseras_disponibles": [
+          "Clear",
+          "Tinted",
+          "Mirror"
+        ],
+        "material": null
+      },
+      "imagen": "/img/productos/smk-gullwin-solid-gl200.webp",
+      "destacado": false,
+      "costo_base": 170,
+      "markup": 1.35,
+      "precio_usd": 230.99,
+      "margen_bruto": 60.99
+    },
+    {
+      "id": "smk-gullwin-solid-ma600",
+      "sku": "MA600",
+      "nombre": "SMK GULLWIN SOLID · Matt",
+      "marca": "SMK",
+      "familia": "GULLWIN SOLID",
+      "tipo": "Modular",
+      "especificaciones": {
+        "tipo": "Modular",
+        "certificacion": "ECE 22.06",
+        "linea": "GULLWIN",
+        "acabado": "Matt",
+        "colores": [
+          "Matt"
+        ],
+        "tallas": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "viseras_disponibles": [
+          "Clear",
+          "Tinted",
+          "Mirror"
+        ],
+        "material": null
+      },
+      "imagen": "/img/productos/smk-gullwin-solid-ma600.webp",
+      "destacado": false,
+      "costo_base": 170,
+      "markup": 1.35,
+      "precio_usd": 230.99,
+      "margen_bruto": 60.99
+    },
+    {
+      "id": "smk-typhoon-rd1-ma235",
+      "sku": "MA235",
+      "nombre": "SMK TYPHOON RD1 · Matt",
+      "marca": "SMK",
+      "familia": "TYPHOON RD1",
+      "tipo": "Jet",
+      "especificaciones": {
+        "tipo": "Jet",
+        "certificacion": "ECE 22.06",
+        "linea": "TYPHOON",
+        "acabado": "Matt",
+        "colores": [
+          "Matt"
+        ],
+        "tallas": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "viseras_disponibles": [
+          "Clear",
+          "Mirror",
+          "Rainbow"
+        ],
+        "material": null
+      },
+      "imagen": "/img/productos/smk-typhoon-rd1-ma235.webp",
+      "destacado": false,
+      "costo_base": 130,
+      "markup": 1.35,
+      "precio_usd": 176.99,
+      "margen_bruto": 46.99
+    },
+    {
+      "id": "smk-typhoon-mystic-gl295",
+      "sku": "GL295",
+      "nombre": "SMK TYPHOON MYSTIC · Glossy",
+      "marca": "SMK",
+      "familia": "TYPHOON MYSTIC",
+      "tipo": "Jet",
+      "especificaciones": {
+        "tipo": "Jet",
+        "certificacion": "ECE 22.06",
+        "linea": "TYPHOON",
+        "acabado": "Glossy",
+        "colores": [
+          "Glossy"
+        ],
+        "tallas": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "viseras_disponibles": [
+          "Clear",
+          "Mirror",
+          "Rainbow"
+        ],
+        "material": null
+      },
+      "imagen": "/img/productos/smk-typhoon-mystic-gl295.webp",
+      "destacado": false,
+      "costo_base": 130,
+      "markup": 1.35,
+      "precio_usd": 176.99,
+      "margen_bruto": 46.99
+    },
+    {
+      "id": "smk-typhoon-aerot-ma266",
+      "sku": "MA266",
+      "nombre": "SMK TYPHOON AEROT · Matt",
+      "marca": "SMK",
+      "familia": "TYPHOON AEROT",
+      "tipo": "Jet",
+      "especificaciones": {
+        "tipo": "Jet",
+        "certificacion": "ECE 22.06",
+        "linea": "TYPHOON",
+        "acabado": "Matt",
+        "colores": [
+          "Matt"
+        ],
+        "tallas": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "viseras_disponibles": [
+          "Clear",
+          "Mirror",
+          "Rainbow"
+        ],
+        "material": null
+      },
+      "imagen": "/img/productos/smk-typhoon-aerot-ma266.webp",
+      "destacado": false,
+      "costo_base": 130,
+      "markup": 1.35,
+      "precio_usd": 176.99,
+      "margen_bruto": 46.99
+    },
+    {
+      "id": "smk-typhoon-solid-gl200",
+      "sku": "GL200",
+      "nombre": "SMK TYPHOON SOLID · Glossy",
+      "marca": "SMK",
+      "familia": "TYPHOON SOLID",
+      "tipo": "Jet",
+      "especificaciones": {
+        "tipo": "Jet",
+        "certificacion": "ECE 22.06",
+        "linea": "TYPHOON",
+        "acabado": "Glossy",
+        "colores": [
+          "Glossy"
+        ],
+        "tallas": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "viseras_disponibles": [
+          "Clear",
+          "Mirror",
+          "Rainbow"
+        ],
+        "material": null
+      },
+      "imagen": "/img/productos/smk-typhoon-solid-gl200.webp",
+      "destacado": false,
+      "costo_base": 130,
+      "markup": 1.35,
+      "precio_usd": 176.99,
+      "margen_bruto": 46.99
+    },
+    {
+      "id": "smk-typhoon-solid-ma600",
+      "sku": "MA600",
+      "nombre": "SMK TYPHOON SOLID · Matt",
+      "marca": "SMK",
+      "familia": "TYPHOON SOLID",
+      "tipo": "Jet",
+      "especificaciones": {
+        "tipo": "Jet",
+        "certificacion": "ECE 22.06",
+        "linea": "TYPHOON",
+        "acabado": "Matt",
+        "colores": [
+          "Matt"
+        ],
+        "tallas": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "viseras_disponibles": [
+          "Clear",
+          "Mirror",
+          "Rainbow"
+        ],
+        "material": null
+      },
+      "imagen": "/img/productos/smk-typhoon-solid-ma600.webp",
+      "destacado": false,
+      "costo_base": 130,
+      "markup": 1.35,
+      "precio_usd": 176.99,
+      "margen_bruto": 46.99
+    },
+    {
+      "id": "smk-laminar-solid-gl100",
+      "sku": "GL100",
+      "nombre": "SMK LAMINAR SOLID · Glossy",
+      "marca": "SMK",
+      "familia": "LAMINAR SOLID",
+      "tipo": "Jet",
+      "especificaciones": {
+        "tipo": "Jet",
+        "certificacion": "ECE 22.06",
+        "linea": "LAMINAR",
+        "acabado": "Glossy",
+        "colores": [
+          "Glossy"
+        ],
+        "tallas": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "viseras_disponibles": [
+          "75% Tinted",
+          "Gold Mirror",
+          "Dark Blue Mirror",
+          "Light Blue Mirror",
+          "Rainbow"
+        ],
+        "material": null
+      },
+      "imagen": "/img/productos/smk-laminar-solid-gl100.webp",
+      "destacado": false,
+      "costo_base": 80,
+      "markup": 1.35,
+      "precio_usd": 108.99,
+      "margen_bruto": 28.99
+    },
+    {
+      "id": "smk-laminar-solid-gl200",
+      "sku": "GL200",
+      "nombre": "SMK LAMINAR SOLID · Glossy",
+      "marca": "SMK",
+      "familia": "LAMINAR SOLID",
+      "tipo": "Jet",
+      "especificaciones": {
+        "tipo": "Jet",
+        "certificacion": "ECE 22.06",
+        "linea": "LAMINAR",
+        "acabado": "Glossy",
+        "colores": [
+          "Glossy"
+        ],
+        "tallas": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "viseras_disponibles": [
+          "75% Tinted",
+          "Gold Mirror",
+          "Dark Blue Mirror",
+          "Light Blue Mirror",
+          "Rainbow"
+        ],
+        "material": null
+      },
+      "imagen": "/img/productos/smk-laminar-solid-gl200.webp",
+      "destacado": false,
+      "costo_base": 80,
+      "markup": 1.35,
+      "precio_usd": 108.99,
+      "margen_bruto": 28.99
+    },
+    {
+      "id": "smk-laminar-solid-ma200",
+      "sku": "MA200",
+      "nombre": "SMK LAMINAR SOLID · Matt",
+      "marca": "SMK",
+      "familia": "LAMINAR SOLID",
+      "tipo": "Jet",
+      "especificaciones": {
+        "tipo": "Jet",
+        "certificacion": "ECE 22.06",
+        "linea": "LAMINAR",
+        "acabado": "Matt",
+        "colores": [
+          "Matt"
+        ],
+        "tallas": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "viseras_disponibles": [
+          "75% Tinted",
+          "Gold Mirror",
+          "Dark Blue Mirror",
+          "Light Blue Mirror",
+          "Rainbow"
+        ],
+        "material": null
+      },
+      "imagen": "/img/productos/smk-laminar-solid-ma200.webp",
+      "destacado": false,
+      "costo_base": 80,
+      "markup": 1.35,
+      "precio_usd": 108.99,
+      "margen_bruto": 28.99
+    },
+    {
+      "id": "smk-laminar-solid-hv400",
+      "sku": "HV400",
+      "nombre": "SMK LAMINAR SOLID · Hi-Viz",
+      "marca": "SMK",
+      "familia": "LAMINAR SOLID",
+      "tipo": "Jet",
+      "especificaciones": {
+        "tipo": "Jet",
+        "certificacion": "ECE 22.06",
+        "linea": "LAMINAR",
+        "acabado": "Hi-Viz",
+        "colores": [
+          "Hi-Viz"
+        ],
+        "tallas": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "viseras_disponibles": [
+          "75% Tinted",
+          "Gold Mirror",
+          "Dark Blue Mirror",
+          "Light Blue Mirror",
+          "Rainbow"
+        ],
+        "material": null
+      },
+      "imagen": "/img/productos/smk-laminar-solid-hv400.webp",
+      "destacado": false,
+      "costo_base": 80,
+      "markup": 1.35,
+      "precio_usd": 108.99,
+      "margen_bruto": 28.99
+    },
+    {
+      "id": "smk-patriot-solid-gl200",
+      "sku": "GL200",
+      "nombre": "SMK PATRIOT SOLID · Glossy",
+      "marca": "SMK",
+      "familia": "PATRIOT SOLID",
+      "tipo": "Jet",
+      "especificaciones": {
+        "tipo": "Jet",
+        "certificacion": "ECE 22.06",
+        "linea": "PATRIOT",
+        "acabado": "Glossy",
+        "colores": [
+          "Glossy"
+        ],
+        "tallas": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "viseras_disponibles": [],
+        "material": null
+      },
+      "imagen": "/img/productos/smk-patriot-solid-gl200.webp",
+      "destacado": false,
+      "costo_base": 80,
+      "markup": 1.35,
+      "precio_usd": 108.99,
+      "margen_bruto": 28.99
+    },
+    {
+      "id": "smk-patriot-solid-ma200",
+      "sku": "MA200",
+      "nombre": "SMK PATRIOT SOLID · Matt",
+      "marca": "SMK",
+      "familia": "PATRIOT SOLID",
+      "tipo": "Jet",
+      "especificaciones": {
+        "tipo": "Jet",
+        "certificacion": "ECE 22.06",
+        "linea": "PATRIOT",
+        "acabado": "Matt",
+        "colores": [
+          "Matt"
+        ],
+        "tallas": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "viseras_disponibles": [],
+        "material": null
+      },
+      "imagen": "/img/productos/smk-patriot-solid-ma200.webp",
+      "destacado": false,
+      "costo_base": 80,
+      "markup": 1.35,
+      "precio_usd": 108.99,
+      "margen_bruto": 28.99
+    },
+    {
+      "id": "smk-patriot-solid-ma600",
+      "sku": "MA600",
+      "nombre": "SMK PATRIOT SOLID · Matt",
+      "marca": "SMK",
+      "familia": "PATRIOT SOLID",
+      "tipo": "Jet",
+      "especificaciones": {
+        "tipo": "Jet",
+        "certificacion": "ECE 22.06",
+        "linea": "PATRIOT",
+        "acabado": "Matt",
+        "colores": [
+          "Matt"
+        ],
+        "tallas": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "viseras_disponibles": [],
+        "material": null
+      },
+      "imagen": "/img/productos/smk-patriot-solid-ma600.webp",
+      "destacado": false,
+      "costo_base": 80,
+      "markup": 1.35,
+      "precio_usd": 108.99,
+      "margen_bruto": 28.99
+    },
+    {
+      "id": "givi-hx30-x30-flip-back-hx30bn900",
+      "sku": "HX30BN900",
+      "nombre": "GIVI HX30 X30 FLIP-BACK · Matt Black",
+      "marca": "GIVI",
+      "familia": "HX30 X30 FLIP-BACK",
+      "tipo": "Modular",
+      "especificaciones": {
+        "tipo": "Modular",
+        "certificacion": null,
+        "linea": "HX30",
+        "acabado": "Matt Black",
+        "colores": [
+          "Negro mate"
+        ],
+        "tallas": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "viseras_disponibles": [],
+        "material": null
+      },
+      "imagen": "/img/productos/givi-hx30-x30-flip-back-hx30bn900.webp",
+      "destacado": false,
+      "costo_base": 290,
+      "markup": 1.35,
+      "precio_usd": 392.99,
+      "margen_bruto": 102.99
+    },
+    {
+      "id": "givi-hx30-x30-flip-back-hx30fpuby",
+      "sku": "HX30FPUBY",
+      "nombre": "GIVI HX30 X30 FLIP-BACK · Pulsar Titanium / Yellow",
+      "marca": "GIVI",
+      "familia": "HX30 X30 FLIP-BACK",
+      "tipo": "Modular",
+      "especificaciones": {
+        "tipo": "Modular",
+        "certificacion": null,
+        "linea": "HX30",
+        "acabado": "Pulsar Titanium / Yellow",
+        "colores": [
+          "Titanio",
+          "Amarillo"
+        ],
+        "tallas": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "viseras_disponibles": [],
+        "material": null
+      },
+      "imagen": "/img/productos/givi-hx30-x30-flip-back-hx30fpuby.webp",
+      "destacado": false,
+      "costo_base": 290,
+      "markup": 1.35,
+      "precio_usd": 392.99,
+      "margen_bruto": 102.99
+    },
+    {
+      "id": "givi-hx27-modular-hx27bn900",
+      "sku": "HX27BN900",
+      "nombre": "GIVI HX27 MODULAR · Solid Matt Black",
+      "marca": "GIVI",
+      "familia": "HX27 MODULAR",
+      "tipo": "Modular",
+      "especificaciones": {
+        "tipo": "Modular",
+        "certificacion": null,
+        "linea": "HX27",
+        "acabado": "Solid Matt Black",
+        "colores": [
+          "Negro mate"
+        ],
+        "tallas": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "viseras_disponibles": [],
+        "material": null
+      },
+      "imagen": "/img/productos/givi-hx27-modular-hx27bn900.webp",
+      "destacado": false,
+      "costo_base": 180,
+      "markup": 1.35,
+      "precio_usd": 243.99,
+      "margen_bruto": 63.99
+    },
+    {
+      "id": "givi-hx27-modular-hx27rtrty",
+      "sku": "HX27RTRTY",
+      "nombre": "GIVI HX27 MODULAR · Flip Up Tourer Matt",
+      "marca": "GIVI",
+      "familia": "HX27 MODULAR",
+      "tipo": "Modular",
+      "especificaciones": {
+        "tipo": "Modular",
+        "certificacion": null,
+        "linea": "HX27",
+        "acabado": "Flip Up Tourer Matt",
+        "colores": [
+          "Mate"
+        ],
+        "tallas": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "viseras_disponibles": [],
+        "material": null
+      },
+      "imagen": "/img/productos/givi-hx27-modular-hx27rtrty.webp",
+      "destacado": false,
+      "costo_base": 190,
+      "markup": 1.35,
+      "precio_usd": 257.99,
+      "margen_bruto": 67.99
+    },
+    {
+      "id": "givi-h509f-enigma-h509fngbd",
+      "sku": "H509FNGBD",
+      "nombre": "GIVI H509F ENIGMA · Black / Titanium / Gold",
+      "marca": "GIVI",
+      "familia": "H509F ENIGMA",
+      "tipo": "Integral",
+      "especificaciones": {
+        "tipo": "Integral",
+        "certificacion": null,
+        "linea": "H509",
+        "acabado": "Black / Titanium / Gold",
+        "colores": [
+          "Negro",
+          "Titanio",
+          "Dorado"
+        ],
+        "tallas": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "viseras_disponibles": [],
+        "material": null
+      },
+      "imagen": "/img/productos/givi-h509f-enigma-h509fngbd.webp",
+      "destacado": false,
+      "costo_base": 180,
+      "markup": 1.35,
+      "precio_usd": 243.99,
+      "margen_bruto": 63.99
+    },
+    {
+      "id": "givi-h509f-enigma-h509fngbk",
+      "sku": "H509FNGBK",
+      "nombre": "GIVI H509F ENIGMA · Black / Titanium",
+      "marca": "GIVI",
+      "familia": "H509F ENIGMA",
+      "tipo": "Integral",
+      "especificaciones": {
+        "tipo": "Integral",
+        "certificacion": null,
+        "linea": "H509",
+        "acabado": "Black / Titanium",
+        "colores": [
+          "Negro",
+          "Titanio"
+        ],
+        "tallas": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "viseras_disponibles": [],
+        "material": null
+      },
+      "imagen": "/img/productos/givi-h509f-enigma-h509fngbk.webp",
+      "destacado": false,
+      "costo_base": 180,
+      "markup": 1.35,
+      "precio_usd": 243.99,
+      "margen_bruto": 63.99
+    },
+    {
+      "id": "givi-h509f-enigma-h509fngbp",
+      "sku": "H509FNGBP",
+      "nombre": "GIVI H509F ENIGMA · Black / Titanium / Pink",
+      "marca": "GIVI",
+      "familia": "H509F ENIGMA",
+      "tipo": "Integral",
+      "especificaciones": {
+        "tipo": "Integral",
+        "certificacion": null,
+        "linea": "H509",
+        "acabado": "Black / Titanium / Pink",
+        "colores": [
+          "Negro",
+          "Titanio",
+          "Rosado"
+        ],
+        "tallas": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "viseras_disponibles": [],
+        "material": null
+      },
+      "imagen": "/img/productos/givi-h509f-enigma-h509fngbp.webp",
+      "destacado": false,
+      "costo_base": 180,
+      "markup": 1.35,
+      "precio_usd": 243.99,
+      "margen_bruto": 63.99
+    },
+    {
+      "id": "givi-h509f-assault-h509fsabt",
+      "sku": "H509FSABT",
+      "nombre": "GIVI H509F ASSAULT · Black / Titanium / Silver",
+      "marca": "GIVI",
+      "familia": "H509F ASSAULT",
+      "tipo": "Integral",
+      "especificaciones": {
+        "tipo": "Integral",
+        "certificacion": null,
+        "linea": "H509",
+        "acabado": "Black / Titanium / Silver",
+        "colores": [
+          "Negro",
+          "Titanio",
+          "Plata"
+        ],
+        "tallas": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "viseras_disponibles": [],
+        "material": null
+      },
+      "imagen": "/img/productos/givi-h509f-assault-h509fsabt.webp",
+      "destacado": false,
+      "costo_base": 200,
+      "markup": 1.35,
+      "precio_usd": 270.99,
+      "margen_bruto": 70.99
+    },
+    {
+      "id": "givi-h509f-assault-h509fsabr",
+      "sku": "H509FSABR",
+      "nombre": "GIVI H509F ASSAULT · Black / Titanium / Red",
+      "marca": "GIVI",
+      "familia": "H509F ASSAULT",
+      "tipo": "Integral",
+      "especificaciones": {
+        "tipo": "Integral",
+        "certificacion": null,
+        "linea": "H509",
+        "acabado": "Black / Titanium / Red",
+        "colores": [
+          "Negro",
+          "Titanio",
+          "Rojo"
+        ],
+        "tallas": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "viseras_disponibles": [],
+        "material": null
+      },
+      "imagen": "/img/productos/givi-h509f-assault-h509fsabr.webp",
+      "destacado": false,
+      "costo_base": 200,
+      "markup": 1.35,
+      "precio_usd": 270.99,
+      "margen_bruto": 70.99
+    },
+    {
+      "id": "givi-hx29-hx29dcrbn",
+      "sku": "HX29DCRBN",
+      "nombre": "GIVI HX29 · Carbon Jet Black Gold",
+      "marca": "GIVI",
+      "familia": "HX29",
+      "tipo": "Jet",
+      "especificaciones": {
+        "tipo": "Jet",
+        "certificacion": null,
+        "linea": "HX29",
+        "acabado": "Carbon Jet Black Gold",
+        "colores": [
+          "Carbono",
+          "Negro",
+          "Dorado"
+        ],
+        "tallas": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "viseras_disponibles": [],
+        "material": "Fibra de carbono"
+      },
+      "imagen": "/img/productos/givi-hx29-hx29dcrbn.webp",
+      "destacado": false,
+      "costo_base": 360,
+      "markup": 1.35,
+      "precio_usd": 486.99,
+      "margen_bruto": 126.99
+    },
+    {
+      "id": "givi-hx29-hx29bn900",
+      "sku": "HX29BN900",
+      "nombre": "GIVI HX29 · Fiber Jet Matt Black",
+      "marca": "GIVI",
+      "familia": "HX29",
+      "tipo": "Jet",
+      "especificaciones": {
+        "tipo": "Jet",
+        "certificacion": null,
+        "linea": "HX29",
+        "acabado": "Fiber Jet Matt Black",
+        "colores": [
+          "Negro mate"
+        ],
+        "tallas": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "viseras_disponibles": [],
+        "material": "Fibra"
+      },
+      "imagen": "/img/productos/givi-hx29-hx29bn900.webp",
+      "destacado": false,
+      "costo_base": 240,
+      "markup": 1.35,
+      "precio_usd": 324.99,
+      "margen_bruto": 84.99
+    },
+    {
+      "id": "givi-hx25-basic-solid-hx25bn900",
+      "sku": "HX25BN900",
+      "nombre": "GIVI HX25 BASIC / SOLID · Matt Black",
+      "marca": "GIVI",
+      "familia": "HX25 BASIC / SOLID",
+      "tipo": "Jet",
+      "especificaciones": {
+        "tipo": "Jet",
+        "certificacion": null,
+        "linea": "HX25",
+        "acabado": "Matt Black",
+        "colores": [
+          "Negro mate"
+        ],
+        "tallas": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "viseras_disponibles": [],
+        "material": null
+      },
+      "imagen": "/img/productos/givi-hx25-basic-solid-hx25bn900.webp",
+      "destacado": false,
+      "costo_base": 120,
+      "markup": 1.35,
+      "precio_usd": 162.99,
+      "margen_bruto": 42.99
+    },
+    {
+      "id": "givi-hx25-basic-solid-hx25bb509",
+      "sku": "HX25BB509",
+      "nombre": "GIVI HX25 BASIC / SOLID · Matt Blue",
+      "marca": "GIVI",
+      "familia": "HX25 BASIC / SOLID",
+      "tipo": "Jet",
+      "especificaciones": {
+        "tipo": "Jet",
+        "certificacion": null,
+        "linea": "HX25",
+        "acabado": "Matt Blue",
+        "colores": [
+          "Azul mate"
+        ],
+        "tallas": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "viseras_disponibles": [],
+        "material": null
+      },
+      "imagen": "/img/productos/givi-hx25-basic-solid-hx25bb509.webp",
+      "destacado": false,
+      "costo_base": 120,
+      "markup": 1.35,
+      "precio_usd": 162.99,
+      "margen_bruto": 42.99
+    },
+    {
+      "id": "givi-hx25-basic-solid-hx25bg767",
+      "sku": "HX25BG767",
+      "nombre": "GIVI HX25 BASIC / SOLID · Solid Grey",
+      "marca": "GIVI",
+      "familia": "HX25 BASIC / SOLID",
+      "tipo": "Jet",
+      "especificaciones": {
+        "tipo": "Jet",
+        "certificacion": null,
+        "linea": "HX25",
+        "acabado": "Solid Grey",
+        "colores": [
+          "Gris"
+        ],
+        "tallas": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "viseras_disponibles": [],
+        "material": null
+      },
+      "imagen": "/img/productos/givi-hx25-basic-solid-hx25bg767.webp",
+      "destacado": false,
+      "costo_base": 120,
+      "markup": 1.35,
+      "precio_usd": 162.99,
+      "margen_bruto": 42.99
+    },
+    {
+      "id": "givi-hx25-basic-solid-hx25bb910",
+      "sku": "HX25BB910",
+      "nombre": "GIVI HX25 BASIC / SOLID · Solid White",
+      "marca": "GIVI",
+      "familia": "HX25 BASIC / SOLID",
+      "tipo": "Jet",
+      "especificaciones": {
+        "tipo": "Jet",
+        "certificacion": null,
+        "linea": "HX25",
+        "acabado": "Solid White",
+        "colores": [
+          "Blanco"
+        ],
+        "tallas": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "viseras_disponibles": [],
+        "material": null
+      },
+      "imagen": "/img/productos/givi-hx25-basic-solid-hx25bb910.webp",
+      "destacado": false,
+      "costo_base": 120,
+      "markup": 1.35,
+      "precio_usd": 162.99,
+      "margen_bruto": 42.99
+    },
+    {
+      "id": "givi-hx25-jet-trace-hx25ftctr",
+      "sku": "HX25FTCTR",
+      "nombre": "GIVI HX25 JET TRACE · Matt Titanium / Black / Red",
+      "marca": "GIVI",
+      "familia": "HX25 JET TRACE",
+      "tipo": "Jet",
+      "especificaciones": {
+        "tipo": "Jet",
+        "certificacion": null,
+        "linea": "HX25",
+        "acabado": "Matt Titanium / Black / Red",
+        "colores": [
+          "Titanio",
+          "Negro",
+          "Rojo"
+        ],
+        "tallas": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "viseras_disponibles": [],
+        "material": null
+      },
+      "imagen": "/img/productos/givi-hx25-jet-trace-hx25ftctr.webp",
+      "destacado": false,
+      "costo_base": 130,
+      "markup": 1.35,
+      "precio_usd": 176.99,
+      "margen_bruto": 46.99
+    },
+    {
+      "id": "givi-hx25-jet-trace-hx25ftcbk",
+      "sku": "HX25FTCBK",
+      "nombre": "GIVI HX25 JET TRACE · Matt Black / Titanium",
+      "marca": "GIVI",
+      "familia": "HX25 JET TRACE",
+      "tipo": "Jet",
+      "especificaciones": {
+        "tipo": "Jet",
+        "certificacion": null,
+        "linea": "HX25",
+        "acabado": "Matt Black / Titanium",
+        "colores": [
+          "Negro",
+          "Titanio"
+        ],
+        "tallas": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "viseras_disponibles": [],
+        "material": null
+      },
+      "imagen": "/img/productos/givi-hx25-jet-trace-hx25ftcbk.webp",
+      "destacado": false,
+      "costo_base": 130,
+      "markup": 1.35,
+      "precio_usd": 176.99,
+      "margen_bruto": 46.99
+    },
+    {
+      "id": "givi-hx25-jet-trace-hx25ftcby",
+      "sku": "HX25FTCBY",
+      "nombre": "GIVI HX25 JET TRACE · Matt Black / Titanium / Yellow",
+      "marca": "GIVI",
+      "familia": "HX25 JET TRACE",
+      "tipo": "Jet",
+      "especificaciones": {
+        "tipo": "Jet",
+        "certificacion": null,
+        "linea": "HX25",
+        "acabado": "Matt Black / Titanium / Yellow",
+        "colores": [
+          "Negro",
+          "Titanio",
+          "Amarillo"
+        ],
+        "tallas": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "viseras_disponibles": [],
+        "material": null
+      },
+      "imagen": "/img/productos/givi-hx25-jet-trace-hx25ftcby.webp",
+      "destacado": false,
+      "costo_base": 130,
+      "markup": 1.35,
+      "precio_usd": 176.99,
+      "margen_bruto": 46.99
+    },
+    {
+      "id": "givi-hx25-jet-trace-hx25ftcgy",
+      "sku": "HX25FTCGY",
+      "nombre": "GIVI HX25 JET TRACE · Grey / Black / Yellow",
+      "marca": "GIVI",
+      "familia": "HX25 JET TRACE",
+      "tipo": "Jet",
+      "especificaciones": {
+        "tipo": "Jet",
+        "certificacion": null,
+        "linea": "HX25",
+        "acabado": "Grey / Black / Yellow",
+        "colores": [
+          "Gris",
+          "Negro",
+          "Amarillo"
+        ],
+        "tallas": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "viseras_disponibles": [],
+        "material": null
+      },
+      "imagen": "/img/productos/givi-hx25-jet-trace-hx25ftcgy.webp",
+      "destacado": false,
+      "costo_base": 130,
+      "markup": 1.35,
+      "precio_usd": 176.99,
+      "margen_bruto": 46.99
+    },
+    {
+      "id": "givi-hx25-jet-target-hx25ftgbw",
+      "sku": "HX25FTGBW",
+      "nombre": "GIVI HX25 JET TARGET · Black / White / Red",
+      "marca": "GIVI",
+      "familia": "HX25 JET TARGET",
+      "tipo": "Jet",
+      "especificaciones": {
+        "tipo": "Jet",
+        "certificacion": null,
+        "linea": "HX25",
+        "acabado": "Black / White / Red",
+        "colores": [
+          "Negro",
+          "Blanco",
+          "Rojo"
+        ],
+        "tallas": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "viseras_disponibles": [],
+        "material": null
+      },
+      "imagen": "/img/productos/givi-hx25-jet-target-hx25ftgbw.webp",
+      "destacado": false,
+      "costo_base": 130,
+      "markup": 1.35,
+      "precio_usd": 176.99,
+      "margen_bruto": 46.99
+    },
+    {
+      "id": "givi-hx25-jet-target-hx25ftgtp",
+      "sku": "HX25FTGTP",
+      "nombre": "GIVI HX25 JET TARGET · Titanium / Pink",
+      "marca": "GIVI",
+      "familia": "HX25 JET TARGET",
+      "tipo": "Jet",
+      "especificaciones": {
+        "tipo": "Jet",
+        "certificacion": null,
+        "linea": "HX25",
+        "acabado": "Titanium / Pink",
+        "colores": [
+          "Titanio",
+          "Rosado"
+        ],
+        "tallas": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "viseras_disponibles": [],
+        "material": null
+      },
+      "imagen": "/img/productos/givi-hx25-jet-target-hx25ftgtp.webp",
+      "destacado": false,
+      "costo_base": 130,
+      "markup": 1.35,
+      "precio_usd": 176.99,
+      "margen_bruto": 46.99
+    },
+    {
+      "id": "givi-hx25-jet-target-hx25ftgtb",
+      "sku": "HX25FTGTB",
+      "nombre": "GIVI HX25 JET TARGET · Titanium / Black / Yellow",
+      "marca": "GIVI",
+      "familia": "HX25 JET TARGET",
+      "tipo": "Jet",
+      "especificaciones": {
+        "tipo": "Jet",
+        "certificacion": null,
+        "linea": "HX25",
+        "acabado": "Titanium / Black / Yellow",
+        "colores": [
+          "Titanio",
+          "Negro",
+          "Amarillo"
+        ],
+        "tallas": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "viseras_disponibles": [],
+        "material": null
+      },
+      "imagen": "/img/productos/givi-hx25-jet-target-hx25ftgtb.webp",
+      "destacado": false,
+      "costo_base": 130,
+      "markup": 1.35,
+      "precio_usd": 176.99,
+      "margen_bruto": 46.99
+    },
+    {
+      "id": "givi-hx25-jet-target-hx25ftgtk",
+      "sku": "HX25FTGTK",
+      "nombre": "GIVI HX25 JET TARGET · Titanium / Black",
+      "marca": "GIVI",
+      "familia": "HX25 JET TARGET",
+      "tipo": "Jet",
+      "especificaciones": {
+        "tipo": "Jet",
+        "certificacion": null,
+        "linea": "HX25",
+        "acabado": "Titanium / Black",
+        "colores": [
+          "Titanio",
+          "Negro"
+        ],
+        "tallas": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "viseras_disponibles": [],
+        "material": null
+      },
+      "imagen": "/img/productos/givi-hx25-jet-target-hx25ftgtk.webp",
+      "destacado": false,
+      "costo_base": 130,
+      "markup": 1.35,
+      "precio_usd": 176.99,
+      "margen_bruto": 46.99
+    },
+    {
+      "id": "givi-h125-jet-12-5b-basic-h125bg768",
+      "sku": "H125BG768",
+      "nombre": "GIVI H125 JET 12.5B BASIC · Titanium / Red",
+      "marca": "GIVI",
+      "familia": "H125 JET 12.5B BASIC",
+      "tipo": "Semintegral",
+      "especificaciones": {
+        "tipo": "Semintegral",
+        "certificacion": null,
+        "linea": "H12.5",
+        "acabado": "Titanium / Red",
+        "colores": [
+          "Titanio",
+          "Rojo"
+        ],
+        "tallas": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "viseras_disponibles": [],
+        "material": null
+      },
+      "imagen": "/img/productos/givi-h125-jet-12-5b-basic-h125bg768.webp",
+      "destacado": false,
+      "costo_base": 120,
+      "markup": 1.35,
+      "precio_usd": 162.99,
+      "margen_bruto": 42.99
+    },
+    {
+      "id": "givi-h125-jet-12-5b-basic-h125bn900",
+      "sku": "H125BN900",
+      "nombre": "GIVI H125 JET 12.5B BASIC · Matt Black",
+      "marca": "GIVI",
+      "familia": "H125 JET 12.5B BASIC",
+      "tipo": "Semintegral",
+      "especificaciones": {
+        "tipo": "Semintegral",
+        "certificacion": null,
+        "linea": "H12.5",
+        "acabado": "Matt Black",
+        "colores": [
+          "Negro mate"
+        ],
+        "tallas": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "viseras_disponibles": [],
+        "material": null
+      },
+      "imagen": "/img/productos/givi-h125-jet-12-5b-basic-h125bn900.webp",
+      "destacado": false,
+      "costo_base": 120,
+      "markup": 1.35,
+      "precio_usd": 162.99,
+      "margen_bruto": 42.99
+    },
+    {
+      "id": "givi-h125-jet-12-5b-basic-h125bg767",
+      "sku": "H125BG767",
+      "nombre": "GIVI H125 JET 12.5B BASIC · Glossy Grey / Yellow",
+      "marca": "GIVI",
+      "familia": "H125 JET 12.5B BASIC",
+      "tipo": "Semintegral",
+      "especificaciones": {
+        "tipo": "Semintegral",
+        "certificacion": null,
+        "linea": "H12.5",
+        "acabado": "Glossy Grey / Yellow",
+        "colores": [
+          "Gris",
+          "Amarillo"
+        ],
+        "tallas": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "viseras_disponibles": [],
+        "material": null
+      },
+      "imagen": "/img/productos/givi-h125-jet-12-5b-basic-h125bg767.webp",
+      "destacado": false,
+      "costo_base": 120,
+      "markup": 1.35,
+      "precio_usd": 162.99,
+      "margen_bruto": 42.99
+    },
+    {
+      "id": "givi-h125-jet-12-5b-basic-h125bb509",
+      "sku": "H125BB509",
+      "nombre": "GIVI H125 JET 12.5B BASIC · Blue Decals Grey",
+      "marca": "GIVI",
+      "familia": "H125 JET 12.5B BASIC",
+      "tipo": "Semintegral",
+      "especificaciones": {
+        "tipo": "Semintegral",
+        "certificacion": null,
+        "linea": "H12.5",
+        "acabado": "Blue Decals Grey",
+        "colores": [
+          "Azul",
+          "Gris"
+        ],
+        "tallas": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "viseras_disponibles": [],
+        "material": null
+      },
+      "imagen": "/img/productos/givi-h125-jet-12-5b-basic-h125bb509.webp",
+      "destacado": false,
+      "costo_base": 120,
+      "markup": 1.35,
+      "precio_usd": 162.99,
+      "margen_bruto": 42.99
+    },
+    {
+      "id": "givi-h125-jet-12-5b-basic-h125bb910",
+      "sku": "H125BB910",
+      "nombre": "GIVI H125 JET 12.5B BASIC · White",
+      "marca": "GIVI",
+      "familia": "H125 JET 12.5B BASIC",
+      "tipo": "Semintegral",
+      "especificaciones": {
+        "tipo": "Semintegral",
+        "certificacion": null,
+        "linea": "H12.5",
+        "acabado": "White",
+        "colores": [
+          "Blanco"
+        ],
+        "tallas": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "viseras_disponibles": [],
+        "material": null
+      },
+      "imagen": "/img/productos/givi-h125-jet-12-5b-basic-h125bb910.webp",
+      "destacado": false,
+      "costo_base": 120,
+      "markup": 1.35,
+      "precio_usd": 162.99,
+      "margen_bruto": 42.99
+    },
+    {
+      "id": "givi-h125-jet-12-5b-touch-h125fthbr",
+      "sku": "H125FTHBR",
+      "nombre": "GIVI H125 JET 12.5B TOUCH · Black / Red",
+      "marca": "GIVI",
+      "familia": "H125 JET 12.5B TOUCH",
+      "tipo": "Semintegral",
+      "especificaciones": {
+        "tipo": "Semintegral",
+        "certificacion": null,
+        "linea": "H12.5",
+        "acabado": "Black / Red",
+        "colores": [
+          "Negro",
+          "Rojo"
+        ],
+        "tallas": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "viseras_disponibles": [],
+        "material": null
+      },
+      "imagen": "/img/productos/givi-h125-jet-12-5b-touch-h125fthbr.webp",
+      "destacado": false,
+      "costo_base": 130,
+      "markup": 1.35,
+      "precio_usd": 176.99,
+      "margen_bruto": 46.99
+    },
+    {
+      "id": "givi-h125-jet-12-5b-touch-h125fthby",
+      "sku": "H125FTHBY",
+      "nombre": "GIVI H125 JET 12.5B TOUCH · Black / Yellow",
+      "marca": "GIVI",
+      "familia": "H125 JET 12.5B TOUCH",
+      "tipo": "Semintegral",
+      "especificaciones": {
+        "tipo": "Semintegral",
+        "certificacion": null,
+        "linea": "H12.5",
+        "acabado": "Black / Yellow",
+        "colores": [
+          "Negro",
+          "Amarillo"
+        ],
+        "tallas": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "viseras_disponibles": [],
+        "material": null
+      },
+      "imagen": "/img/productos/givi-h125-jet-12-5b-touch-h125fthby.webp",
+      "destacado": false,
+      "costo_base": 130,
+      "markup": 1.35,
+      "precio_usd": 176.99,
+      "margen_bruto": 46.99
+    },
+    {
+      "id": "givi-h125-jet-12-5b-touch-h125fthgy",
+      "sku": "H125FTHGY",
+      "nombre": "GIVI H125 JET 12.5B TOUCH · Grey / Yellow",
+      "marca": "GIVI",
+      "familia": "H125 JET 12.5B TOUCH",
+      "tipo": "Semintegral",
+      "especificaciones": {
+        "tipo": "Semintegral",
+        "certificacion": null,
+        "linea": "H12.5",
+        "acabado": "Grey / Yellow",
+        "colores": [
+          "Gris",
+          "Amarillo"
+        ],
+        "tallas": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "viseras_disponibles": [],
+        "material": null
+      },
+      "imagen": "/img/productos/givi-h125-jet-12-5b-touch-h125fthgy.webp",
+      "destacado": false,
+      "costo_base": 130,
+      "markup": 1.35,
+      "precio_usd": 176.99,
+      "margen_bruto": 46.99
+    },
+    {
+      "id": "givi-h125-jet-12-5b-touch-h125fthtp",
+      "sku": "H125FTHTP",
+      "nombre": "GIVI H125 JET 12.5B TOUCH · Titanium / Pink",
+      "marca": "GIVI",
+      "familia": "H125 JET 12.5B TOUCH",
+      "tipo": "Semintegral",
+      "especificaciones": {
+        "tipo": "Semintegral",
+        "certificacion": null,
+        "linea": "H12.5",
+        "acabado": "Titanium / Pink",
+        "colores": [
+          "Titanio",
+          "Rosado"
+        ],
+        "tallas": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "viseras_disponibles": [],
+        "material": null
+      },
+      "imagen": "/img/productos/givi-h125-jet-12-5b-touch-h125fthtp.webp",
+      "destacado": false,
+      "costo_base": 130,
+      "markup": 1.35,
+      "precio_usd": 176.99,
+      "margen_bruto": 46.99
+    },
+    {
+      "id": "givi-11-7-demi-jet-h117bn900",
+      "sku": "H117BN900",
+      "nombre": "GIVI 11.7 DEMI JET · Black / Titanium",
+      "marca": "GIVI",
+      "familia": "11.7 DEMI JET",
+      "tipo": "Semintegral",
+      "especificaciones": {
+        "tipo": "Semintegral",
+        "certificacion": null,
+        "linea": "H11.7",
+        "acabado": "Black / Titanium",
+        "colores": [
+          "Negro",
+          "Titanio"
+        ],
+        "tallas": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "viseras_disponibles": [],
+        "material": null
+      },
+      "imagen": "/img/productos/givi-11-7-demi-jet-h117bn900.webp",
+      "destacado": false,
+      "costo_base": 100,
+      "markup": 1.35,
+      "precio_usd": 135.99,
+      "margen_bruto": 35.99
+    },
+    {
+      "id": "givi-11-7-demi-jet-h117bg768",
+      "sku": "H117BG768",
+      "nombre": "GIVI 11.7 DEMI JET · Titanium / Yellow",
+      "marca": "GIVI",
+      "familia": "11.7 DEMI JET",
+      "tipo": "Semintegral",
+      "especificaciones": {
+        "tipo": "Semintegral",
+        "certificacion": null,
+        "linea": "H11.7",
+        "acabado": "Titanium / Yellow",
+        "colores": [
+          "Titanio",
+          "Amarillo"
+        ],
+        "tallas": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "viseras_disponibles": [],
+        "material": null
+      },
+      "imagen": "/img/productos/givi-11-7-demi-jet-h117bg768.webp",
+      "destacado": false,
+      "costo_base": 100,
+      "markup": 1.35,
+      "precio_usd": 135.99,
+      "margen_bruto": 35.99
+    },
+    {
+      "id": "givi-11-7-demi-jet-h117bb910",
+      "sku": "H117BB910",
+      "nombre": "GIVI 11.7 DEMI JET · Glossy White",
+      "marca": "GIVI",
+      "familia": "11.7 DEMI JET",
+      "tipo": "Semintegral",
+      "especificaciones": {
+        "tipo": "Semintegral",
+        "certificacion": null,
+        "linea": "H11.7",
+        "acabado": "Glossy White",
+        "colores": [
+          "Blanco"
+        ],
+        "tallas": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "viseras_disponibles": [],
+        "material": null
+      },
+      "imagen": "/img/productos/givi-11-7-demi-jet-h117bb910.webp",
+      "destacado": false,
+      "costo_base": 100,
+      "markup": 1.35,
+      "precio_usd": 135.99,
+      "margen_bruto": 35.99
+    },
+    {
+      "id": "givi-11-7-demi-jet-h117bg127",
+      "sku": "H117BG127",
+      "nombre": "GIVI 11.7 DEMI JET · Fluo",
+      "marca": "GIVI",
+      "familia": "11.7 DEMI JET",
+      "tipo": "Semintegral",
+      "especificaciones": {
+        "tipo": "Semintegral",
+        "certificacion": null,
+        "linea": "H11.7",
+        "acabado": "Fluo",
+        "colores": [
+          "Fluorescente"
+        ],
+        "tallas": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "viseras_disponibles": [],
+        "material": null
+      },
+      "imagen": "/img/productos/givi-11-7-demi-jet-h117bg127.webp",
+      "destacado": false,
+      "costo_base": 100,
+      "markup": 1.35,
+      "precio_usd": 135.99,
+      "margen_bruto": 35.99
+    },
+    {
+      "id": "givi-11-7-demi-jet-h117bb508",
+      "sku": "H117BB508",
+      "nombre": "GIVI 11.7 DEMI JET · Sky Blue",
+      "marca": "GIVI",
+      "familia": "11.7 DEMI JET",
+      "tipo": "Semintegral",
+      "especificaciones": {
+        "tipo": "Semintegral",
+        "certificacion": null,
+        "linea": "H11.7",
+        "acabado": "Sky Blue",
+        "colores": [
+          "Celeste"
+        ],
+        "tallas": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "viseras_disponibles": [],
+        "material": null
+      },
+      "imagen": "/img/productos/givi-11-7-demi-jet-h117bb508.webp",
+      "destacado": false,
+      "costo_base": 100,
+      "markup": 1.35,
+      "precio_usd": 135.99,
+      "margen_bruto": 35.99
+    },
+    {
+      "id": "givi-11-7-demi-jet-h117br300",
+      "sku": "H117BR300",
+      "nombre": "GIVI 11.7 DEMI JET · Glossy Red",
+      "marca": "GIVI",
+      "familia": "11.7 DEMI JET",
+      "tipo": "Semintegral",
+      "especificaciones": {
+        "tipo": "Semintegral",
+        "certificacion": null,
+        "linea": "H11.7",
+        "acabado": "Glossy Red",
+        "colores": [
+          "Rojo"
+        ],
+        "tallas": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "viseras_disponibles": [],
+        "material": null
+      },
+      "imagen": "/img/productos/givi-11-7-demi-jet-h117br300.webp",
+      "destacado": false,
+      "costo_base": 100,
+      "markup": 1.35,
+      "precio_usd": 135.99,
+      "margen_bruto": 35.99
+    },
+    {
+      "id": "givi-11-7-demi-jet-h117bg779",
+      "sku": "H117BG779",
+      "nombre": "GIVI 11.7 DEMI JET · Silver / Fucsia",
+      "marca": "GIVI",
+      "familia": "11.7 DEMI JET",
+      "tipo": "Semintegral",
+      "especificaciones": {
+        "tipo": "Semintegral",
+        "certificacion": null,
+        "linea": "H11.7",
+        "acabado": "Silver / Fucsia",
+        "colores": [
+          "Plata",
+          "Fucsia"
+        ],
+        "tallas": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "viseras_disponibles": [],
+        "material": null
+      },
+      "imagen": "/img/productos/givi-11-7-demi-jet-h117bg779.webp",
+      "destacado": false,
+      "costo_base": 100,
+      "markup": 1.35,
+      "precio_usd": 135.99,
+      "margen_bruto": 35.99
+    },
+    {
+      "id": "givi-11-7-demi-jet-h117flcbk",
+      "sku": "H117FLCBK",
+      "nombre": "GIVI 11.7 DEMI JET · Black / White Gloss",
+      "marca": "GIVI",
+      "familia": "11.7 DEMI JET",
+      "tipo": "Semintegral",
+      "especificaciones": {
+        "tipo": "Semintegral",
+        "certificacion": null,
+        "linea": "H11.7",
+        "acabado": "Black / White Gloss",
+        "colores": [
+          "Negro",
+          "Blanco"
+        ],
+        "tallas": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "viseras_disponibles": [],
+        "material": null
+      },
+      "imagen": "/img/productos/givi-11-7-demi-jet-h117flcbk.webp",
+      "destacado": true,
+      "costo_base": 110,
+      "markup": 1.35,
+      "precio_usd": 149.99,
+      "margen_bruto": 39.99
+    },
+    {
+      "id": "givi-11-7-demi-jet-h117flcbd",
+      "sku": "H117FLCBD",
+      "nombre": "GIVI 11.7 DEMI JET · Black-Gold Titanium Gloss",
+      "marca": "GIVI",
+      "familia": "11.7 DEMI JET",
+      "tipo": "Semintegral",
+      "especificaciones": {
+        "tipo": "Semintegral",
+        "certificacion": null,
+        "linea": "H11.7",
+        "acabado": "Black-Gold Titanium Gloss",
+        "colores": [
+          "Negro",
+          "Dorado",
+          "Titanio"
+        ],
+        "tallas": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "viseras_disponibles": [],
+        "material": null
+      },
+      "imagen": "/img/productos/givi-11-7-demi-jet-h117flcbd.webp",
+      "destacado": true,
+      "costo_base": 110,
+      "markup": 1.35,
+      "precio_usd": 149.99,
+      "margen_bruto": 39.99
+    },
+    {
+      "id": "givi-11-7-demi-jet-h117flcbr",
+      "sku": "H117FLCBR",
+      "nombre": "GIVI 11.7 DEMI JET · Black / Grey / Red Glossy",
+      "marca": "GIVI",
+      "familia": "11.7 DEMI JET",
+      "tipo": "Semintegral",
+      "especificaciones": {
+        "tipo": "Semintegral",
+        "certificacion": null,
+        "linea": "H11.7",
+        "acabado": "Black / Grey / Red Glossy",
+        "colores": [
+          "Negro",
+          "Gris",
+          "Rojo"
+        ],
+        "tallas": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "viseras_disponibles": [],
+        "material": null
+      },
+      "imagen": "/img/productos/givi-11-7-demi-jet-h117flcbr.webp",
+      "destacado": true,
+      "costo_base": 110,
+      "markup": 1.35,
+      "precio_usd": 149.99,
+      "margen_bruto": 39.99
+    },
+    {
+      "id": "givi-11-7-demi-jet-h117flcbw",
+      "sku": "H117FLCBW",
+      "nombre": "GIVI 11.7 DEMI JET · Black / Grey Glossy",
+      "marca": "GIVI",
+      "familia": "11.7 DEMI JET",
+      "tipo": "Semintegral",
+      "especificaciones": {
+        "tipo": "Semintegral",
+        "certificacion": null,
+        "linea": "H11.7",
+        "acabado": "Black / Grey Glossy",
+        "colores": [
+          "Negro",
+          "Gris"
+        ],
+        "tallas": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "viseras_disponibles": [],
+        "material": null
+      },
+      "imagen": "/img/productos/givi-11-7-demi-jet-h117flcbw.webp",
+      "destacado": true,
+      "costo_base": 110,
+      "markup": 1.35,
+      "precio_usd": 149.99,
+      "margen_bruto": 39.99
+    },
+    {
+      "id": "givi-11-7-demi-jet-h117flcby",
+      "sku": "H117FLCBY",
+      "nombre": "GIVI 11.7 DEMI JET · Black / Titanium / Fluo Yellow Matt",
+      "marca": "GIVI",
+      "familia": "11.7 DEMI JET",
+      "tipo": "Semintegral",
+      "especificaciones": {
+        "tipo": "Semintegral",
+        "certificacion": null,
+        "linea": "H11.7",
+        "acabado": "Black / Titanium / Fluo Yellow Matt",
+        "colores": [
+          "Negro",
+          "Titanio",
+          "Amarillo fluo"
+        ],
+        "tallas": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "viseras_disponibles": [],
+        "material": null
+      },
+      "imagen": "/img/productos/givi-11-7-demi-jet-h117flcby.webp",
+      "destacado": true,
+      "costo_base": 110,
+      "markup": 1.35,
+      "precio_usd": 149.99,
+      "margen_bruto": 39.99
+    },
+    {
+      "id": "givi-11-7-demi-jet-h117flcts",
+      "sku": "H117FLCTS",
+      "nombre": "GIVI 11.7 DEMI JET · Blue / Grey Matt",
+      "marca": "GIVI",
+      "familia": "11.7 DEMI JET",
+      "tipo": "Semintegral",
+      "especificaciones": {
+        "tipo": "Semintegral",
+        "certificacion": null,
+        "linea": "H11.7",
+        "acabado": "Blue / Grey Matt",
+        "colores": [
+          "Azul",
+          "Gris"
+        ],
+        "tallas": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "viseras_disponibles": [],
+        "material": null
+      },
+      "imagen": "/img/productos/givi-11-7-demi-jet-h117flcts.webp",
+      "destacado": true,
+      "costo_base": 110,
+      "markup": 1.35,
+      "precio_usd": 149.99,
+      "margen_bruto": 39.99
+    },
+    {
+      "id": "givi-11-7-demi-jet-h117flcwh",
+      "sku": "H117FLCWH",
+      "nombre": "GIVI 11.7 DEMI JET · White / Black Glossy",
+      "marca": "GIVI",
+      "familia": "11.7 DEMI JET",
+      "tipo": "Semintegral",
+      "especificaciones": {
+        "tipo": "Semintegral",
+        "certificacion": null,
+        "linea": "H11.7",
+        "acabado": "White / Black Glossy",
+        "colores": [
+          "Blanco",
+          "Negro"
+        ],
+        "tallas": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "viseras_disponibles": [],
+        "material": null
+      },
+      "imagen": "/img/productos/givi-11-7-demi-jet-h117flcwh.webp",
+      "destacado": true,
+      "costo_base": 110,
+      "markup": 1.35,
+      "precio_usd": 149.99,
+      "margen_bruto": 39.99
+    },
+    {
+      "id": "givi-11-7-demi-jet-h117flcwr",
+      "sku": "H117FLCWR",
+      "nombre": "GIVI 11.7 DEMI JET · White / Black / Red Glossy",
+      "marca": "GIVI",
+      "familia": "11.7 DEMI JET",
+      "tipo": "Semintegral",
+      "especificaciones": {
+        "tipo": "Semintegral",
+        "certificacion": null,
+        "linea": "H11.7",
+        "acabado": "White / Black / Red Glossy",
+        "colores": [
+          "Blanco",
+          "Negro",
+          "Rojo"
+        ],
+        "tallas": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "viseras_disponibles": [],
+        "material": null
+      },
+      "imagen": "/img/productos/givi-11-7-demi-jet-h117flcwr.webp",
+      "destacado": true,
+      "costo_base": 110,
+      "markup": 1.35,
+      "precio_usd": 149.99,
+      "margen_bruto": 39.99
+    },
+    {
+      "id": "givi-11-7-demi-jet-h117flcwf",
+      "sku": "H117FLCWF",
+      "nombre": "GIVI 11.7 DEMI JET · White / Black / Fucsia",
+      "marca": "GIVI",
+      "familia": "11.7 DEMI JET",
+      "tipo": "Semintegral",
+      "especificaciones": {
+        "tipo": "Semintegral",
+        "certificacion": null,
+        "linea": "H11.7",
+        "acabado": "White / Black / Fucsia",
+        "colores": [
+          "Blanco",
+          "Negro",
+          "Fucsia"
+        ],
+        "tallas": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "viseras_disponibles": [],
+        "material": null
+      },
+      "imagen": "/img/productos/givi-11-7-demi-jet-h117flcwf.webp",
+      "destacado": true,
+      "costo_base": 110,
+      "markup": 1.35,
+      "precio_usd": 149.99,
+      "margen_bruto": 39.99
+    },
+    {
+      "id": "givi-11-7-demi-jet-h117flcls",
+      "sku": "H117FLCLS",
+      "nombre": "GIVI 11.7 DEMI JET · Blue / Silver",
+      "marca": "GIVI",
+      "familia": "11.7 DEMI JET",
+      "tipo": "Semintegral",
+      "especificaciones": {
+        "tipo": "Semintegral",
+        "certificacion": null,
+        "linea": "H11.7",
+        "acabado": "Blue / Silver",
+        "colores": [
+          "Azul",
+          "Plata"
+        ],
+        "tallas": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "viseras_disponibles": [],
+        "material": null
+      },
+      "imagen": "/img/productos/givi-11-7-demi-jet-h117flcls.webp",
+      "destacado": true,
+      "costo_base": 110,
+      "markup": 1.35,
+      "precio_usd": 149.99,
+      "margen_bruto": 39.99
+    }
+  ]
+}

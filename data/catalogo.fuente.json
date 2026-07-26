@@ -1,0 +1,1159 @@
+{
+  "_nota": "Datos transcritos de los PDFs del proveedor (Google Drive: 'Cascos catálogo costos'). costo_base = costo de compra en USD. ESTE ARCHIVO ES PRIVADO: nunca se sirve al frontend.",
+  "_fuentes": [
+    {
+      "archivo": "CATALOGO CASCO SMK 2025_compressed (1).pdf",
+      "driveId": "1IA8znFvmQwGH0pVvgWvhr876e-6DQTS4",
+      "marca": "SMK",
+      "certificacion": "ECE 22.06"
+    },
+    {
+      "archivo": "CATALOGO GIVI CASCOS 11.7  12.5 (1).pdf",
+      "driveId": "1Wxh7HIdcmGxjt_MbKPBkK98qzOvCxQ7T",
+      "marca": "GIVI",
+      "certificacion": null
+    }
+  ],
+  "_leyenda_codigos_smk": {
+    "GL": "Glossy (brillante)",
+    "MA": "Matt (mate)",
+    "HV": "Hi-Viz (alta visibilidad)"
+  },
+  "familias": [
+    {
+      "marca": "SMK",
+      "familia": "GTJ ROVER",
+      "linea": "GTJ",
+      "tipo": "Integral",
+      "certificacion": "ECE 22.06",
+      "acabado_serie": "Graphic",
+      "viseras": [
+        "Clear",
+        "75% Tinted",
+        "Mirror",
+        "Blue Mirror",
+        "Light Blue Mirror",
+        "Gold Mirror",
+        "Rainbow"
+      ],
+      "modelos": [
+        {
+          "codigo": "GTJ-GL283",
+          "costo_base": 120,
+          "colores": [
+            "Glossy"
+          ]
+        },
+        {
+          "codigo": "GTJ-GL615",
+          "costo_base": 120,
+          "colores": [
+            "Glossy"
+          ]
+        },
+        {
+          "codigo": "GTJ-GL659",
+          "costo_base": 120,
+          "colores": [
+            "Glossy"
+          ]
+        },
+        {
+          "codigo": "GTJ-GL662",
+          "costo_base": 120,
+          "colores": [
+            "Glossy"
+          ]
+        },
+        {
+          "codigo": "GTJ-MA771",
+          "costo_base": 120,
+          "colores": [
+            "Matt"
+          ]
+        },
+        {
+          "codigo": "GTJ-MA872",
+          "costo_base": 120,
+          "colores": [
+            "Matt"
+          ]
+        },
+        {
+          "codigo": "GTJ-MA624",
+          "costo_base": 120,
+          "colores": [
+            "Matt"
+          ]
+        }
+      ]
+    },
+    {
+      "marca": "SMK",
+      "familia": "GTJ ESCAPE",
+      "linea": "GTJ",
+      "tipo": "Integral",
+      "certificacion": "ECE 22.06",
+      "acabado_serie": "Graphic",
+      "viseras": [
+        "Clear",
+        "75% Tinted",
+        "Mirror",
+        "Blue Mirror",
+        "Light Blue Mirror",
+        "Gold Mirror",
+        "Rainbow"
+      ],
+      "modelos": [
+        {
+          "codigo": "GTJ-GL575",
+          "costo_base": 120,
+          "colores": [
+            "Glossy"
+          ]
+        },
+        {
+          "codigo": "GTJ-GL236",
+          "costo_base": 120,
+          "colores": [
+            "Glossy"
+          ]
+        }
+      ]
+    },
+    {
+      "marca": "SMK",
+      "familia": "GTJ TOURER",
+      "linea": "GTJ",
+      "tipo": "Integral",
+      "certificacion": "ECE 22.06",
+      "acabado_serie": "Graphic",
+      "viseras": [
+        "Clear",
+        "75% Tinted",
+        "Mirror",
+        "Blue Mirror",
+        "Light Blue Mirror",
+        "Gold Mirror",
+        "Rainbow"
+      ],
+      "modelos": [
+        {
+          "codigo": "GTJ-GL614",
+          "costo_base": 120,
+          "colores": [
+            "Glossy"
+          ]
+        },
+        {
+          "codigo": "GTJ-GL515",
+          "costo_base": 120,
+          "colores": [
+            "Glossy"
+          ]
+        },
+        {
+          "codigo": "GTJ-GL363",
+          "costo_base": 120,
+          "colores": [
+            "Glossy"
+          ]
+        },
+        {
+          "codigo": "GTJ-MA545",
+          "costo_base": 120,
+          "colores": [
+            "Matt"
+          ]
+        }
+      ]
+    },
+    {
+      "marca": "SMK",
+      "familia": "GTJ LIBERO",
+      "linea": "GTJ",
+      "tipo": "Integral",
+      "certificacion": "ECE 22.06",
+      "acabado_serie": "Graphic",
+      "viseras": [
+        "Clear",
+        "75% Tinted",
+        "Mirror",
+        "Blue Mirror",
+        "Light Blue Mirror",
+        "Gold Mirror",
+        "Rainbow"
+      ],
+      "modelos": [
+        {
+          "codigo": "GTJ-GL157",
+          "costo_base": 120,
+          "colores": [
+            "Glossy"
+          ]
+        }
+      ]
+    },
+    {
+      "marca": "SMK",
+      "familia": "GTJ SOLID",
+      "linea": "GTJ",
+      "tipo": "Integral",
+      "certificacion": "ECE 22.06",
+      "acabado_serie": "Solid",
+      "viseras": [
+        "Clear",
+        "75% Tinted",
+        "Mirror",
+        "Blue Mirror",
+        "Light Blue Mirror",
+        "Gold Mirror",
+        "Rainbow"
+      ],
+      "modelos": [
+        {
+          "codigo": "GTJ-GL100",
+          "costo_base": 110,
+          "colores": [
+            "Glossy"
+          ]
+        },
+        {
+          "codigo": "GTJ-GL200",
+          "costo_base": 110,
+          "colores": [
+            "Glossy"
+          ]
+        },
+        {
+          "codigo": "GTJ-MA200",
+          "costo_base": 110,
+          "colores": [
+            "Matt"
+          ]
+        },
+        {
+          "codigo": "GTJ-MA300",
+          "costo_base": 110,
+          "colores": [
+            "Matt"
+          ]
+        },
+        {
+          "codigo": "GTJ-MA500",
+          "costo_base": 110,
+          "colores": [
+            "Matt"
+          ]
+        }
+      ]
+    },
+    {
+      "marca": "SMK",
+      "familia": "GULLWIN VENTURE",
+      "linea": "GULLWIN",
+      "tipo": "Modular",
+      "certificacion": "ECE 22.06",
+      "acabado_serie": "Graphic",
+      "viseras": [
+        "Clear",
+        "Tinted",
+        "Mirror"
+      ],
+      "modelos": [
+        {
+          "codigo": "GL238",
+          "costo_base": 170,
+          "colores": [
+            "Glossy"
+          ]
+        },
+        {
+          "codigo": "GL254",
+          "costo_base": 170,
+          "colores": [
+            "Glossy"
+          ]
+        },
+        {
+          "codigo": "GL213",
+          "costo_base": 170,
+          "colores": [
+            "Glossy"
+          ]
+        },
+        {
+          "codigo": "MA263",
+          "costo_base": 170,
+          "colores": [
+            "Matt"
+          ]
+        },
+        {
+          "codigo": "MA264",
+          "costo_base": 170,
+          "colores": [
+            "Matt"
+          ]
+        }
+      ]
+    },
+    {
+      "marca": "SMK",
+      "familia": "GULLWIN CHARGER",
+      "linea": "GULLWIN",
+      "tipo": "Modular",
+      "certificacion": "ECE 22.06",
+      "acabado_serie": "Graphic",
+      "viseras": [
+        "Clear",
+        "Tinted",
+        "Mirror"
+      ],
+      "modelos": [
+        {
+          "codigo": "GL219",
+          "costo_base": 170,
+          "colores": [
+            "Glossy"
+          ]
+        },
+        {
+          "codigo": "GL263",
+          "costo_base": 170,
+          "colores": [
+            "Glossy"
+          ]
+        },
+        {
+          "codigo": "MA253",
+          "costo_base": 170,
+          "colores": [
+            "Matt"
+          ]
+        },
+        {
+          "codigo": "MA254",
+          "costo_base": 170,
+          "colores": [
+            "Matt"
+          ]
+        },
+        {
+          "codigo": "MA257",
+          "costo_base": 170,
+          "colores": [
+            "Matt"
+          ]
+        }
+      ]
+    },
+    {
+      "marca": "SMK",
+      "familia": "GULLWIN KRESTO",
+      "linea": "GULLWIN",
+      "tipo": "Modular",
+      "certificacion": "ECE 22.06",
+      "acabado_serie": "Graphic",
+      "viseras": [
+        "Clear",
+        "Tinted",
+        "Mirror"
+      ],
+      "modelos": [
+        {
+          "codigo": "GL169",
+          "costo_base": 170,
+          "colores": [
+            "Glossy"
+          ]
+        }
+      ]
+    },
+    {
+      "marca": "SMK",
+      "familia": "GULLWIN SOLID",
+      "linea": "GULLWIN",
+      "tipo": "Modular",
+      "certificacion": "ECE 22.06",
+      "acabado_serie": "Solid",
+      "viseras": [
+        "Clear",
+        "Tinted",
+        "Mirror"
+      ],
+      "modelos": [
+        {
+          "codigo": "GL100",
+          "costo_base": 170,
+          "colores": [
+            "Glossy"
+          ]
+        },
+        {
+          "codigo": "GL200",
+          "costo_base": 170,
+          "colores": [
+            "Glossy"
+          ]
+        },
+        {
+          "codigo": "MA600",
+          "costo_base": 170,
+          "colores": [
+            "Matt"
+          ]
+        }
+      ]
+    },
+    {
+      "marca": "SMK",
+      "familia": "TYPHOON RD1",
+      "linea": "TYPHOON",
+      "tipo": "Jet",
+      "certificacion": "ECE 22.06",
+      "acabado_serie": "Graphic",
+      "viseras": [
+        "Clear",
+        "Mirror",
+        "Rainbow"
+      ],
+      "modelos": [
+        {
+          "codigo": "MA235",
+          "costo_base": 130,
+          "colores": [
+            "Matt"
+          ]
+        }
+      ]
+    },
+    {
+      "marca": "SMK",
+      "familia": "TYPHOON MYSTIC",
+      "linea": "TYPHOON",
+      "tipo": "Jet",
+      "certificacion": "ECE 22.06",
+      "acabado_serie": "Graphic",
+      "viseras": [
+        "Clear",
+        "Mirror",
+        "Rainbow"
+      ],
+      "modelos": [
+        {
+          "codigo": "GL295",
+          "costo_base": 130,
+          "colores": [
+            "Glossy"
+          ]
+        }
+      ]
+    },
+    {
+      "marca": "SMK",
+      "familia": "TYPHOON AEROT",
+      "linea": "TYPHOON",
+      "tipo": "Jet",
+      "certificacion": "ECE 22.06",
+      "acabado_serie": "Graphic",
+      "viseras": [
+        "Clear",
+        "Mirror",
+        "Rainbow"
+      ],
+      "modelos": [
+        {
+          "codigo": "MA266",
+          "costo_base": 130,
+          "colores": [
+            "Matt"
+          ]
+        }
+      ]
+    },
+    {
+      "marca": "SMK",
+      "familia": "TYPHOON SOLID",
+      "linea": "TYPHOON",
+      "tipo": "Jet",
+      "certificacion": "ECE 22.06",
+      "acabado_serie": "Solid",
+      "viseras": [
+        "Clear",
+        "Mirror",
+        "Rainbow"
+      ],
+      "modelos": [
+        {
+          "codigo": "GL200",
+          "costo_base": 130,
+          "colores": [
+            "Glossy"
+          ]
+        },
+        {
+          "codigo": "MA600",
+          "costo_base": 130,
+          "colores": [
+            "Matt"
+          ]
+        }
+      ]
+    },
+    {
+      "marca": "SMK",
+      "familia": "LAMINAR SOLID",
+      "linea": "LAMINAR",
+      "tipo": "Jet",
+      "certificacion": "ECE 22.06",
+      "acabado_serie": "Solid",
+      "viseras": [
+        "75% Tinted",
+        "Gold Mirror",
+        "Dark Blue Mirror",
+        "Light Blue Mirror",
+        "Rainbow"
+      ],
+      "modelos": [
+        {
+          "codigo": "GL100",
+          "costo_base": 80,
+          "colores": [
+            "Glossy"
+          ]
+        },
+        {
+          "codigo": "GL200",
+          "costo_base": 80,
+          "colores": [
+            "Glossy"
+          ]
+        },
+        {
+          "codigo": "MA200",
+          "costo_base": 80,
+          "colores": [
+            "Matt"
+          ]
+        },
+        {
+          "codigo": "HV400",
+          "costo_base": 80,
+          "colores": [
+            "Hi-Viz"
+          ]
+        }
+      ]
+    },
+    {
+      "marca": "SMK",
+      "familia": "PATRIOT SOLID",
+      "linea": "PATRIOT",
+      "tipo": "Jet",
+      "certificacion": "ECE 22.06",
+      "acabado_serie": "Solid",
+      "viseras": [],
+      "modelos": [
+        {
+          "codigo": "GL200",
+          "costo_base": 80,
+          "colores": [
+            "Glossy"
+          ]
+        },
+        {
+          "codigo": "MA200",
+          "costo_base": 80,
+          "colores": [
+            "Matt"
+          ]
+        },
+        {
+          "codigo": "MA600",
+          "costo_base": 80,
+          "colores": [
+            "Matt"
+          ]
+        }
+      ]
+    },
+    {
+      "marca": "GIVI",
+      "familia": "HX30 X30 FLIP-BACK",
+      "linea": "HX30",
+      "tipo": "Modular",
+      "certificacion": null,
+      "acabado_serie": null,
+      "viseras": [],
+      "modelos": [
+        {
+          "codigo": "HX30BN900",
+          "costo_base": 290,
+          "nombre_color": "Matt Black",
+          "colores": [
+            "Negro mate"
+          ]
+        },
+        {
+          "codigo": "HX30FPUBY",
+          "costo_base": 290,
+          "nombre_color": "Pulsar Titanium / Yellow",
+          "colores": [
+            "Titanio",
+            "Amarillo"
+          ]
+        }
+      ]
+    },
+    {
+      "marca": "GIVI",
+      "familia": "HX27 MODULAR",
+      "linea": "HX27",
+      "tipo": "Modular",
+      "certificacion": null,
+      "acabado_serie": null,
+      "viseras": [],
+      "modelos": [
+        {
+          "codigo": "HX27BN900",
+          "costo_base": 180,
+          "nombre_color": "Solid Matt Black",
+          "colores": [
+            "Negro mate"
+          ]
+        },
+        {
+          "codigo": "HX27RTRTY",
+          "costo_base": 190,
+          "nombre_color": "Flip Up Tourer Matt",
+          "colores": [
+            "Mate"
+          ]
+        }
+      ]
+    },
+    {
+      "marca": "GIVI",
+      "familia": "H509F ENIGMA",
+      "linea": "H509",
+      "tipo": "Integral",
+      "certificacion": null,
+      "acabado_serie": "Enigma",
+      "viseras": [],
+      "modelos": [
+        {
+          "codigo": "H509FNGBD",
+          "costo_base": 180,
+          "nombre_color": "Black / Titanium / Gold",
+          "colores": [
+            "Negro",
+            "Titanio",
+            "Dorado"
+          ]
+        },
+        {
+          "codigo": "H509FNGBK",
+          "costo_base": 180,
+          "nombre_color": "Black / Titanium",
+          "colores": [
+            "Negro",
+            "Titanio"
+          ]
+        },
+        {
+          "codigo": "H509FNGBP",
+          "costo_base": 180,
+          "nombre_color": "Black / Titanium / Pink",
+          "colores": [
+            "Negro",
+            "Titanio",
+            "Rosado"
+          ]
+        }
+      ]
+    },
+    {
+      "marca": "GIVI",
+      "familia": "H509F ASSAULT",
+      "linea": "H509",
+      "tipo": "Integral",
+      "certificacion": null,
+      "acabado_serie": "Assault",
+      "viseras": [],
+      "modelos": [
+        {
+          "codigo": "H509FSABT",
+          "costo_base": 200,
+          "nombre_color": "Black / Titanium / Silver",
+          "colores": [
+            "Negro",
+            "Titanio",
+            "Plata"
+          ]
+        },
+        {
+          "codigo": "H509FSABR",
+          "costo_base": 200,
+          "nombre_color": "Black / Titanium / Red",
+          "colores": [
+            "Negro",
+            "Titanio",
+            "Rojo"
+          ]
+        }
+      ]
+    },
+    {
+      "marca": "GIVI",
+      "familia": "HX29",
+      "linea": "HX29",
+      "tipo": "Jet",
+      "certificacion": null,
+      "acabado_serie": null,
+      "viseras": [],
+      "modelos": [
+        {
+          "codigo": "HX29DCRBN",
+          "costo_base": 360,
+          "nombre_color": "Carbon Jet Black Gold",
+          "colores": [
+            "Carbono",
+            "Negro",
+            "Dorado"
+          ],
+          "material": "Fibra de carbono"
+        },
+        {
+          "codigo": "HX29BN900",
+          "costo_base": 240,
+          "nombre_color": "Fiber Jet Matt Black",
+          "colores": [
+            "Negro mate"
+          ],
+          "material": "Fibra"
+        }
+      ]
+    },
+    {
+      "marca": "GIVI",
+      "familia": "HX25 BASIC / SOLID",
+      "linea": "HX25",
+      "tipo": "Jet",
+      "certificacion": null,
+      "acabado_serie": "Basic",
+      "viseras": [],
+      "modelos": [
+        {
+          "codigo": "HX25BN900",
+          "costo_base": 120,
+          "nombre_color": "Matt Black",
+          "colores": [
+            "Negro mate"
+          ]
+        },
+        {
+          "codigo": "HX25BB509",
+          "costo_base": 120,
+          "nombre_color": "Matt Blue",
+          "colores": [
+            "Azul mate"
+          ]
+        },
+        {
+          "codigo": "HX25BG767",
+          "costo_base": 120,
+          "nombre_color": "Solid Grey",
+          "colores": [
+            "Gris"
+          ]
+        },
+        {
+          "codigo": "HX25BB910",
+          "costo_base": 120,
+          "nombre_color": "Solid White",
+          "colores": [
+            "Blanco"
+          ]
+        }
+      ]
+    },
+    {
+      "marca": "GIVI",
+      "familia": "HX25 JET TRACE",
+      "linea": "HX25",
+      "tipo": "Jet",
+      "certificacion": null,
+      "acabado_serie": "Trace",
+      "viseras": [],
+      "modelos": [
+        {
+          "codigo": "HX25FTCTR",
+          "costo_base": 130,
+          "nombre_color": "Matt Titanium / Black / Red",
+          "colores": [
+            "Titanio",
+            "Negro",
+            "Rojo"
+          ]
+        },
+        {
+          "codigo": "HX25FTCBK",
+          "costo_base": 130,
+          "nombre_color": "Matt Black / Titanium",
+          "colores": [
+            "Negro",
+            "Titanio"
+          ]
+        },
+        {
+          "codigo": "HX25FTCBY",
+          "costo_base": 130,
+          "nombre_color": "Matt Black / Titanium / Yellow",
+          "colores": [
+            "Negro",
+            "Titanio",
+            "Amarillo"
+          ]
+        },
+        {
+          "codigo": "HX25FTCGY",
+          "costo_base": 130,
+          "nombre_color": "Grey / Black / Yellow",
+          "colores": [
+            "Gris",
+            "Negro",
+            "Amarillo"
+          ]
+        }
+      ]
+    },
+    {
+      "marca": "GIVI",
+      "familia": "HX25 JET TARGET",
+      "linea": "HX25",
+      "tipo": "Jet",
+      "certificacion": null,
+      "acabado_serie": "Target",
+      "viseras": [],
+      "modelos": [
+        {
+          "codigo": "HX25FTGBW",
+          "costo_base": 130,
+          "nombre_color": "Black / White / Red",
+          "colores": [
+            "Negro",
+            "Blanco",
+            "Rojo"
+          ]
+        },
+        {
+          "codigo": "HX25FTGTP",
+          "costo_base": 130,
+          "nombre_color": "Titanium / Pink",
+          "colores": [
+            "Titanio",
+            "Rosado"
+          ]
+        },
+        {
+          "codigo": "HX25FTGTB",
+          "costo_base": 130,
+          "nombre_color": "Titanium / Black / Yellow",
+          "colores": [
+            "Titanio",
+            "Negro",
+            "Amarillo"
+          ]
+        },
+        {
+          "codigo": "HX25FTGTK",
+          "costo_base": 130,
+          "nombre_color": "Titanium / Black",
+          "colores": [
+            "Titanio",
+            "Negro"
+          ]
+        }
+      ]
+    },
+    {
+      "marca": "GIVI",
+      "familia": "H125 JET 12.5B BASIC",
+      "linea": "H12.5",
+      "tipo": "Semintegral",
+      "certificacion": null,
+      "acabado_serie": "Basic",
+      "viseras": [],
+      "modelos": [
+        {
+          "codigo": "H125BG768",
+          "costo_base": 120,
+          "nombre_color": "Titanium / Red",
+          "colores": [
+            "Titanio",
+            "Rojo"
+          ]
+        },
+        {
+          "codigo": "H125BN900",
+          "costo_base": 120,
+          "nombre_color": "Matt Black",
+          "colores": [
+            "Negro mate"
+          ]
+        },
+        {
+          "codigo": "H125BG767",
+          "costo_base": 120,
+          "nombre_color": "Glossy Grey / Yellow",
+          "colores": [
+            "Gris",
+            "Amarillo"
+          ]
+        },
+        {
+          "codigo": "H125BB509",
+          "costo_base": 120,
+          "nombre_color": "Blue Decals Grey",
+          "colores": [
+            "Azul",
+            "Gris"
+          ]
+        },
+        {
+          "codigo": "H125BB910",
+          "costo_base": 120,
+          "nombre_color": "White",
+          "colores": [
+            "Blanco"
+          ]
+        }
+      ]
+    },
+    {
+      "marca": "GIVI",
+      "familia": "H125 JET 12.5B TOUCH",
+      "linea": "H12.5",
+      "tipo": "Semintegral",
+      "certificacion": null,
+      "acabado_serie": "Touch",
+      "viseras": [],
+      "modelos": [
+        {
+          "codigo": "H125FTHBR",
+          "costo_base": 130,
+          "nombre_color": "Black / Red",
+          "colores": [
+            "Negro",
+            "Rojo"
+          ]
+        },
+        {
+          "codigo": "H125FTHBY",
+          "costo_base": 130,
+          "nombre_color": "Black / Yellow",
+          "colores": [
+            "Negro",
+            "Amarillo"
+          ]
+        },
+        {
+          "codigo": "H125FTHGY",
+          "costo_base": 130,
+          "nombre_color": "Grey / Yellow",
+          "colores": [
+            "Gris",
+            "Amarillo"
+          ]
+        },
+        {
+          "codigo": "H125FTHTP",
+          "costo_base": 130,
+          "nombre_color": "Titanium / Pink",
+          "colores": [
+            "Titanio",
+            "Rosado"
+          ]
+        }
+      ]
+    },
+    {
+      "marca": "GIVI",
+      "familia": "11.7 DEMI JET",
+      "linea": "H11.7",
+      "tipo": "Semintegral",
+      "certificacion": null,
+      "acabado_serie": "Demi Jet",
+      "viseras": [],
+      "modelos": [
+        {
+          "codigo": "H117BN900",
+          "costo_base": 100,
+          "nombre_color": "Black / Titanium",
+          "colores": [
+            "Negro",
+            "Titanio"
+          ]
+        },
+        {
+          "codigo": "H117BG768",
+          "costo_base": 100,
+          "nombre_color": "Titanium / Yellow",
+          "colores": [
+            "Titanio",
+            "Amarillo"
+          ]
+        },
+        {
+          "codigo": "H117BB910",
+          "costo_base": 100,
+          "nombre_color": "Glossy White",
+          "colores": [
+            "Blanco"
+          ]
+        },
+        {
+          "codigo": "H117BG127",
+          "costo_base": 100,
+          "nombre_color": "Fluo",
+          "colores": [
+            "Fluorescente"
+          ]
+        },
+        {
+          "codigo": "H117BB508",
+          "costo_base": 100,
+          "nombre_color": "Sky Blue",
+          "colores": [
+            "Celeste"
+          ]
+        },
+        {
+          "codigo": "H117BR300",
+          "costo_base": 100,
+          "nombre_color": "Glossy Red",
+          "colores": [
+            "Rojo"
+          ]
+        },
+        {
+          "codigo": "H117BG779",
+          "costo_base": 100,
+          "nombre_color": "Silver / Fucsia",
+          "colores": [
+            "Plata",
+            "Fucsia"
+          ]
+        }
+      ]
+    },
+    {
+      "marca": "GIVI",
+      "familia": "11.7 DEMI JET",
+      "linea": "H11.7",
+      "tipo": "Semintegral",
+      "certificacion": null,
+      "acabado_serie": "Demi Jet",
+      "viseras": [],
+      "destacado": true,
+      "modelos": [
+        {
+          "codigo": "H117FLCBK",
+          "costo_base": 110,
+          "nombre_color": "Black / White Gloss",
+          "colores": [
+            "Negro",
+            "Blanco"
+          ]
+        },
+        {
+          "codigo": "H117FLCBD",
+          "costo_base": 110,
+          "nombre_color": "Black-Gold Titanium Gloss",
+          "colores": [
+            "Negro",
+            "Dorado",
+            "Titanio"
+          ]
+        },
+        {
+          "codigo": "H117FLCBR",
+          "costo_base": 110,
+          "nombre_color": "Black / Grey / Red Glossy",
+          "colores": [
+            "Negro",
+            "Gris",
+            "Rojo"
+          ]
+        },
+        {
+          "codigo": "H117FLCBW",
+          "costo_base": 110,
+          "nombre_color": "Black / Grey Glossy",
+          "colores": [
+            "Negro",
+            "Gris"
+          ]
+        },
+        {
+          "codigo": "H117FLCBY",
+          "costo_base": 110,
+          "nombre_color": "Black / Titanium / Fluo Yellow Matt",
+          "colores": [
+            "Negro",
+            "Titanio",
+            "Amarillo fluo"
+          ]
+        },
+        {
+          "codigo": "H117FLCTS",
+          "costo_base": 110,
+          "nombre_color": "Blue / Grey Matt",
+          "colores": [
+            "Azul",
+            "Gris"
+          ]
+        },
+        {
+          "codigo": "H117FLCWH",
+          "costo_base": 110,
+          "nombre_color": "White / Black Glossy",
+          "colores": [
+            "Blanco",
+            "Negro"
+          ]
+        },
+        {
+          "codigo": "H117FLCWR",
+          "costo_base": 110,
+          "nombre_color": "White / Black / Red Glossy",
+          "colores": [
+            "Blanco",
+            "Negro",
+            "Rojo"
+          ]
+        },
+        {
+          "codigo": "H117FLCWF",
+          "costo_base": 110,
+          "nombre_color": "White / Black / Fucsia",
+          "colores": [
+            "Blanco",
+            "Negro",
+            "Fucsia"
+          ]
+        },
+        {
+          "codigo": "H117FLCLS",
+          "costo_base": 110,
+          "nombre_color": "Blue / Silver",
+          "colores": [
+            "Azul",
+            "Plata"
+          ]
+        }
+      ]
+    }
+  ]
+}
